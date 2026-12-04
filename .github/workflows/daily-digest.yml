@@ -1,0 +1,32 @@
+name: Daily Exam Current Affairs Digest
+
+on:
+  schedule:
+    # Runs daily at 01:30 UTC (07:00 AM IST)
+    - cron: '30 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Collect exam-only World & India news
+        run: node scripts/collect_static.js
+
+      - name: Commit updated daily digest
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add daily_digest.json
+          git diff --cached --quiet || (git commit -m "Update daily exam digest $(date -u +%Y-%m-%d)" && git push)

@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Daily GA & World Affairs Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Personal PIN Lock Overlay -->
+  <div id="pinLockOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal card" style="max-width:380px;text-align:center;">
+      <div class="brand-badge" style="margin:0 auto 10px;">GA</div>
+      <h2 style="margin:0 0 6px;">Personal Revision Hub</h2>
+      <p class="muted small">Enter your personal PIN to unlock your daily digest, notes, and test history.</p>
+      <form id="pinUnlockForm" class="form-stack" style="margin-top:12px;">
+        <input id="pinUnlockInput" type="password" inputmode="numeric" maxlength="12" placeholder="Enter PIN" required autofocus style="text-align:center;font-size:1.1rem;letter-spacing:3px;" />
+        <div id="pinUnlockError" class="small" style="color:var(--red);min-height:18px;"></div>
+        <button type="submit" class="btn btn-primary">Unlock Hub</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">GA</div>
+        <div>
+          <h1>Personal Daily GA &amp; World Affairs Hub</h1>
+          <p class="subtitle">Private Daily Collector • Static GK + Current Affairs Tests • SBI / RRB / NTPC / Group 2</p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="search-wrap">
+          <input id="globalSearch" type="search" placeholder="Search schemes, static GK, news… ( / )" autocomplete="off" />
+        </div>
+        <select id="examFilter" aria-label="Filter by Exam">
+          <option value="ALL">All Exams</option>
+          <option value="SBI / RRB Mains">SBI / RRB Mains</option>
+          <option value="RRB NTPC / SM">RRB NTPC / Station Master</option>
+          <option value="Group 2">Group 2 (State PSC)</option>
+        </select>
+        <button id="addCardBtn" class="btn btn-primary">+ Add Card</button>
+        <button id="themeToggle" class="btn btn-ghost" title="Toggle Dark/Light Theme">🌙</button>
+      </div>
+    </header>
+
+    <!-- Navigation & Stats Bar -->
+    <div class="subbar">
+      <nav class="nav-tabs" role="tablist">
+        <button class="nav-tab active" data-view="daily">Today's Capsule</button>
+        <button class="nav-tab" data-view="study">Study &amp; Practice</button>
+        <button class="nav-tab" data-view="digest">World &amp; India Digest</button>
+        <button class="nav-tab" data-view="flashcards">Flashcards</button>
+        <button class="nav-tab" data-view="quiz">Static &amp; CA Tests</button>
+        <button class="nav-tab" data-view="reference">Quick Reference</button>
+        <button class="nav-tab" data-view="custom">My Notes &amp; Security</button>
+      </nav>
+      <div class="stats-pills">
+        <span class="pill pill-streak" id="streakPill">🔥 0-Day Streak</span>
+        <span class="pill pill-mastered" id="masteredPill">✅ 0 / 0 Mastered</span>
+        <span class="pill pill-due" id="duePill">⏳ 0 Due Today</span>
+      </div>
+    </div>
+
+    <!-- Search Results Banner -->
+    <section id="searchResultsPanel" class="panel hidden">
+      <div class="panel-header">
+        <h2>Search Results (<span id="searchCount">0</span>)</h2>
+        <button id="clearSearchBtn" class="btn btn-ghost btn-sm">Clear Search</button>
+      </div>
+      <div id="searchResultsList" class="cards-grid"></div>
+    </section>
+
+    <!-- Main Views -->
+    <main id="mainContent">
+      <!-- VIEW 1: TODAY'S CAPSULE -->
+      <section id="view-daily" class="view active">
+        <div class="hero-grid">
+          <div class="card hero-card">
+            <div class="hero-top">
+              <div>
+                <span class="tag tag-blue" id="todayDateTag">Today</span>
+                <h2>Daily Revision &amp; Testing Capsule</h2>
+                <p class="muted">Collect today's world &amp; India headlines, revise due flashcards, and test both Static GK and Current Affairs.</p>
+              </div>
+              <div class="progress-box">
+                <div class="progress-num" id="dailyGoalPct">0%</div>
+                <div class="progress-label" id="dailyGoalText">0 / 10 done today</div>
+              </div>
+            </div>
+            <div class="progress-track">
+              <div class="progress-fill" id="dailyProgressFill" style="width: 0%"></div>
+            </div>
+            <div class="hero-actions">
+              <button class="btn btn-primary" id="goStudyHubBtn">Read &amp; Practice by Section</button>
+              <button class="btn btn-secondary" id="goDigestBtn">Collect Today's World News</button>
+              <button class="btn btn-ghost" id="startDueCardsBtn">Revise Due Cards</button>
+              <button class="btn btn-ghost" id="startMixedTestBtn">Take Static + CA Mock</button>
+            </div>
+          </div>
+
+          <div class="card summary-card">
+            <h3>High-Trap Alerts (Dec 4, 2026)</h3>
+            <ul class="trap-list">
+              <li><strong>RBI MPC (Dec 4, 2026):</strong> Repo hiked +50 bps to <strong>6.00%</strong> (SDF <strong>5.75%</strong>, MSF <strong>6.25%</strong>, CRR <strong>3.00%</strong>, SLR <strong>18.00%</strong>).</li>
+              <li><strong>VB-G RAM G Act, 2025:</strong> Replaces MGNREGA on <strong>July 1, 2026</strong> (<strong>125 days</strong>, 60-day pause).</li>
+              <li><strong>Budget 2026–27:</strong> Fiscal Deficit <strong>4.3%</strong> | Public Capex <strong>₹12.2L Cr</strong> | STT on futures <strong>0.05%</strong>.</li>
+              <li><strong>2026 Ranks &amp; Summits:</strong> HDI <strong>127th (0.700)</strong> | GII <strong>38th</strong> | BRICS <strong>New Delhi</strong> | COP31 <strong>Antalya</strong>.</li>
+              <li><strong>Oct–Nov 2026 Banking:</strong> HDFC CEO <strong>Anup Bagchi</strong>, Fino CEO <strong>Pratap Singh</strong>, IBBI <strong>Rahul Madan</strong>, FSIB <strong>S.C.L. Das</strong>.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-split">
+          <div class="card">
+            <div class="panel-header">
+              <h3>Today's Priority Cards</h3>
+              <span class="muted small">Due or Weakest First</span>
+            </div>
+            <div id="dailyCardsList" class="mini-list"></div>
+          </div>
+          <div class="card">
+            <div class="panel-header">
+              <h3>Mastery Across Current &amp; Static GK</h3>
+              <span class="muted small" id="dataUpdatedBadge">Data: Dec 3, 2026</span>
+            </div>
+            <div id="topicBreakdown" class="breakdown-list"></div>
+          </div>
+          <div class="card">
+            <h3>RBI Rates (Dec 4, 2026) &amp; Budget 2026–27</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Indicator</th><th>Current Value</th><th>Key Note</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Repo / SDF</strong></td><td><strong>6.00% / 5.75%</strong></td><td>+50 bps hike on Dec 4, 2026</td></tr>
+                  <tr><td><strong>MSF / Bank Rate</strong></td><td><strong>6.25% / 6.25%</strong></td><td>Repo + 0.25%</td></tr>
+                  <tr><td><strong>CRR / SLR</strong></td><td><strong>3.00% / 18.00%</strong></td><td>Of NDTL</td></tr>
+                  <tr><td><strong>UPI Lite / DICGC</strong></td><td>₹1k txn, ₹5k wallet / <strong>₹5L</strong></td><td>Per depositor per bank</td></tr>
+                  <tr><td><strong>Fiscal / Rev. Deficit</strong></td><td><strong>4.3% / 1.5%</strong> of GDP</td><td>Budget 2026–27</td></tr>
+                  <tr><td><strong>Public Capex / Exp.</strong></td><td><strong>₹12.2L Cr / ₹53.5L Cr</strong></td><td>Nominal GDP: 10%; STT: 0.05%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>2026 Awards, Global Ranks &amp; Summits</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Item</th><th>2026 Winner / Rank / Host</th><th>Key Detail</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Nobel Peace / Lit.</strong></td><td>Navanethem Pillay / Anne Carson</td><td>Medicine: Optogenetics trio; Physics: F. Halzen</td></tr>
+                  <tr><td><strong>Nobel Chem. / Econ.</strong></td><td>Kagan &amp; Soai / Hall &amp; Woodford</td><td>Asymmetric catalysis / Macro models</td></tr>
+                  <tr><td><strong>Booker / Intl Booker</strong></td><td>M. John Harrison / Yáng Shuāng-zǐ</td><td>The End of Everything / Taiwan Travelogue</td></tr>
+                  <tr><td><strong>HDI / UN SDG</strong></td><td><strong>127th (0.700)</strong> / <strong>94th (68.3)</strong></td><td>High Human Dev. / Highest-ever SDG rank</td></tr>
+                  <tr><td><strong>GII / IMD / CCPI</strong></td><td><strong>38th</strong> / <strong>44th</strong> / <strong>28th</strong></td><td>WIPO / IMD / Germanwatch</td></tr>
+                  <tr><td><strong>GHI / Happiness / GPI</strong></td><td><strong>100th</strong> / <strong>116th</strong> / <strong>127th</strong></td><td>Serious (24.1) / SDSN / IEP</td></tr>
+                  <tr><td><strong>Gender Gap / Press / CPI</strong></td><td><strong>131st</strong> / <strong>157th</strong> / <strong>91st</strong></td><td>WEF / RSF / Transparency Intl</td></tr>
+                  <tr><td><strong>Swachh Survekshan</strong></td><td><strong>Navi Mumbai (#1)</strong></td><td>Surat (#2), Vijayawada (#3)</td></tr>
+                  <tr><td><strong>BRICS / G20 / COP31</strong></td><td><strong>India</strong> / USA (Miami) / Türkiye</td><td>18th BRICS (New Delhi); SCO: Bishkek</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 1B: STUDY & PRACTICE BY SUB-SECTION -->
+      <section id="view-study" class="view">
+        <div class="section-pills-bar" id="studySectionTabs" role="tablist"></div>
+        <div id="studySectionContainer"></div>
+      </section>
+
+      <!-- VIEW 2: WORLD & INDIA DAILY DIGEST -->
+      <section id="view-digest" class="view">
+        <div class="card" style="margin-bottom:16px;">
+          <div class="toolbar" style="margin-bottom:8px;">
+            <div class="toolbar-group">
+              <h2 style="margin:0;font-size:1.15rem;">Exam-Only Daily Current Affairs Feed</h2>
+              <select id="digestDateSelect" aria-label="Select Digest Date"></select>
+              <select id="digestCatFilter" aria-label="Filter Digest Category">
+                <option value="ALL">All Exam Topics</option>
+                <option value="Banking &amp; Economy">Banking &amp; Economy</option>
+                <option value="Schemes &amp; Cabinet">Schemes &amp; Cabinet</option>
+                <option value="Appointments">Appointments</option>
+                <option value="Railways, Defence &amp; Space">Railways, Defence &amp; Space</option>
+                <option value="World Summits &amp; Orgs">World Summits &amp; Orgs</option>
+                <option value="Awards, Sports &amp; Indices">Awards, Sports &amp; Indices</option>
+              </select>
+            </div>
+            <div class="toolbar-group">
+              <label class="toggle-label" title="Blocks entertainment, stock gossip, and non-exam news">
+                <input type="checkbox" id="examOnlyToggle" checked />
+                Exam-Only Filter
+              </label>
+              <button id="collectNewsBtn" class="btn btn-primary btn-sm">🔄 Collect Exam News</button>
+            </div>
+          </div>
+          <div class="toolbar" style="margin-bottom:8px;">
+            <div class="toolbar-group small">
+              <strong>My Target Exams:</strong>
+              <label class="toggle-label"><input type="checkbox" class="target-exam-cb" value="SBI / RRB Mains" checked /> SBI / RRB Mains</label>
+              <label class="toggle-label"><input type="checkbox" class="target-exam-cb" value="RRB NTPC / SM" checked /> RRB NTPC / Station Master</label>
+              <label class="toggle-label"><input type="checkbox" class="target-exam-cb" value="Group 2" checked /> Group 2</label>
+            </div>
+          </div>
+          <p class="muted small" id="digestStatusLine" style="margin:0;">
+            Exam-Only Mode active: collects RBI/Banking, PIB Schemes, Appointments, Railways/ISRO/Defence, Global Summits &amp; Awards while blocking non-exam noise.
+          </p>
+        </div>
+
+        <div id="digestList" class="cards-grid"></div>
+      </section>
+
+      <!-- VIEW 3: FLASHCARDS -->
+      <section id="view-flashcards" class="view">
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <select id="fcCategory">
+              <option value="ALL">All Categories</option>
+              <option value="Government Schemes">Government Schemes</option>
+              <option value="Recent Appointments">Recent Appointments</option>
+              <option value="Banking &amp; Budget">Banking &amp; Budget (Dec 2026)</option>
+              <option value="Awards, Indices &amp; Summits">Awards, Indices &amp; Summits</option>
+              <option value="Static GK">Static GK</option>
+              <option value="Custom Notes">Custom Notes</option>
+            </select>
+            <label class="toggle-label">
+              <input type="checkbox" id="fcDueOnly" />
+              Due / Needs Review Only
+            </label>
+          </div>
+          <div class="toolbar-group">
+            <span class="muted small" id="fcCounter">Card 1 of 1</span>
+            <button id="fcPrevBtn" class="btn btn-ghost btn-sm">← Prev</button>
+            <button id="fcNextBtn" class="btn btn-ghost btn-sm">Next →</button>
+          </div>
+        </div>
+
+        <div id="flashcardStage" class="flashcard-stage"></div>
+      </section>
+
+      <!-- VIEW 4: STATIC & CA TESTS -->
+      <section id="view-quiz" class="view">
+        <div class="toolbar">
+          <div class="toolbar-group">
+            <select id="quizMode">
+              <option value="MIXED">Mixed Mock (Static + Current Affairs)</option>
+              <option value="CURRENT">Current Affairs Only (Schemes &amp; Appts)</option>
+              <option value="STATIC">Static GK Only (Banking, Railways, Polity, World)</option>
+            </select>
+            <select id="quizLength">
+              <option value="5">5 Questions (Quick Sprint)</option>
+              <option value="10" selected>10 Questions (Daily Test)</option>
+              <option value="20">20 Questions (Mini Mock)</option>
+              <option value="50">All Matching Questions</option>
+            </select>
+            <label class="toggle-label">
+              <input type="checkbox" id="quizWrongOnly" />
+              Mistake Bank Only (<span id="wrongCountBadge">0</span>)
+            </label>
+          </div>
+          <div class="toolbar-group">
+            <span class="pill" id="quizTimerPill">⏱ 00:00</span>
+            <button id="newQuizBtn" class="btn btn-primary btn-sm">Start New Test</button>
+          </div>
+        </div>
+
+        <div id="quizContainer" class="card quiz-card"></div>
+      </section>
+
+      <!-- VIEW 5: QUICK REFERENCE -->
+      <section id="view-reference" class="view">
+        <div class="ref-grid">
+          <div class="card">
+            <h3>Jan Suraksha &amp; Pension Quick Table</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Scheme</th><th>Age</th><th>Premium / Contrib.</th><th>Benefit</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>PMJDY</strong></td><td>All</td><td>Nil</td><td>₹10k OD; ₹2L RuPay accident</td></tr>
+                  <tr><td><strong>PMJJBY</strong></td><td>18–50 yrs</td><td>₹436 / yr</td><td>₹2L life cover (any cause)</td></tr>
+                  <tr><td><strong>PMSBY</strong></td><td>18–70 yrs</td><td>₹20 / yr</td><td>₹2L death / ₹1L partial disab.</td></tr>
+                  <tr><td><strong>APY</strong></td><td>18–40 yrs</td><td>Slab-based</td><td>₹1k–₹5k/mo pension at 60</td></tr>
+                  <tr><td><strong>UPS</strong></td><td>Central Govt</td><td>10% Emp / 18.5% Govt</td><td>50% pay (25+ yrs); min ₹10k</td></tr>
+                  <tr><td><strong>NPS Vatsalya</strong></td><td>&lt;18 yrs</td><td>Min ₹1,000/yr</td><td>Transitions to NPS at 18</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Small Savings Interest Rates (Q3: Oct–Dec 2026)</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Scheme</th><th>Rate (p.a.)</th><th>Key Note</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Sukanya Samriddhi (SSY)</strong></td><td><strong>8.2%</strong></td><td>Compounded annually</td></tr>
+                  <tr><td><strong>Senior Citizens (SCSS)</strong></td><td><strong>8.2%</strong></td><td>Payable quarterly</td></tr>
+                  <tr><td><strong>NSC</strong></td><td><strong>7.7%</strong></td><td>Payable at maturity</td></tr>
+                  <tr><td><strong>Kisan Vikas Patra (KVP)</strong></td><td><strong>7.5%</strong></td><td>Doubles in <strong>115 months</strong></td></tr>
+                  <tr><td><strong>Mahila Samman (MSSC)</strong></td><td><strong>7.5%</strong></td><td>2-year tenure</td></tr>
+                  <tr><td><strong>PPF</strong></td><td><strong>7.1%</strong></td><td>15-year lock-in</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Static GK: Banking &amp; Indian Railways</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Topic</th><th>Fact</th><th>Exam Tip</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>RBI</strong></td><td>Apr 1, 1935 (Act 1934)</td><td>Hilton Young Comm.; Nat. Jan 1, 1949</td></tr>
+                  <tr><td><strong>PSL Targets</strong></td><td>40% Dom. / 75% RRB &amp; SFB</td><td>Agri 18%; Weaker 12%</td></tr>
+                  <tr><td><strong>RTGS / NEFT</strong></td><td>RTGS min ₹2L / NEFT no min</td><td>Both 24x7</td></tr>
+                  <tr><td><strong>Broad Gauge</strong></td><td>1,676 mm</td><td>Standard Metro: 1,435 mm; Metre: 1,000 mm</td></tr>
+                  <tr><td><strong>Railway Zones</strong></td><td>SCoR: Visakhapatnam</td><td>ECoR: Bhubaneswar; SCR: Secunderabad</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Static GK: Polity Articles &amp; Global HQs</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Item</th><th>Detail</th><th>Exam Tip</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Key Articles</strong></td><td>17, 21A, 32, 44, 51A</td><td>110 Money Bill; 148 CAG; 280 FC; 324 ECI</td></tr>
+                  <tr><td><strong>Amendments</strong></td><td>42nd (1976), 73rd (1992), 101st</td><td>Duties, Panchayats, GST</td></tr>
+                  <tr><td><strong>Geneva HQs</strong></td><td>WTO, WHO, ILO, WIPO, WEF</td><td>Washington D.C.: IMF, World Bank</td></tr>
+                  <tr><td><strong>Paris / Vienna</strong></td><td>Paris: UNESCO, FATF, OECD</td><td>Vienna: IAEA, OPEC</td></tr>
+                  <tr><td><strong>Asia Banks</strong></td><td>ADB: Manila | NDB: Shanghai</td><td>AIIB: Beijing</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="card">
+            <h3>RBI Rates (Dec 4, 2026) &amp; Budget 2026–27</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Indicator</th><th>Current Value</th><th>Key Note</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Repo / SDF</strong></td><td><strong>6.00% / 5.75%</strong></td><td>+50 bps hike on Dec 4, 2026</td></tr>
+                  <tr><td><strong>MSF / Bank Rate</strong></td><td><strong>6.25% / 6.25%</strong></td><td>Repo + 0.25%</td></tr>
+                  <tr><td><strong>CRR / SLR</strong></td><td><strong>3.00% / 18.00%</strong></td><td>Of NDTL</td></tr>
+                  <tr><td><strong>UPI Lite / DICGC</strong></td><td>₹1k txn, ₹5k wallet / <strong>₹5L</strong></td><td>Per depositor per bank</td></tr>
+                  <tr><td><strong>Fiscal / Rev. Deficit</strong></td><td><strong>4.3% / 1.5%</strong> of GDP</td><td>Budget 2026–27</td></tr>
+                  <tr><td><strong>Public Capex / Exp.</strong></td><td><strong>₹12.2L Cr / ₹53.5L Cr</strong></td><td>Nominal GDP: 10%; STT: 0.05%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>2026 Awards, Global Ranks &amp; Summits</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Item</th><th>2026 Winner / Rank / Host</th><th>Key Detail</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Nobel Peace / Lit.</strong></td><td>Navanethem Pillay / Anne Carson</td><td>Medicine: Optogenetics trio; Physics: F. Halzen</td></tr>
+                  <tr><td><strong>Nobel Chem. / Econ.</strong></td><td>Kagan &amp; Soai / Hall &amp; Woodford</td><td>Asymmetric catalysis / Macro models</td></tr>
+                  <tr><td><strong>Booker / Intl Booker</strong></td><td>M. John Harrison / Yáng Shuāng-zǐ</td><td>The End of Everything / Taiwan Travelogue</td></tr>
+                  <tr><td><strong>HDI / UN SDG</strong></td><td><strong>127th (0.700)</strong> / <strong>94th (68.3)</strong></td><td>High Human Dev. / Highest-ever SDG rank</td></tr>
+                  <tr><td><strong>GII / IMD / CCPI</strong></td><td><strong>38th</strong> / <strong>44th</strong> / <strong>28th</strong></td><td>WIPO / IMD / Germanwatch</td></tr>
+                  <tr><td><strong>GHI / Happiness / GPI</strong></td><td><strong>100th</strong> / <strong>116th</strong> / <strong>127th</strong></td><td>Serious (24.1) / SDSN / IEP</td></tr>
+                  <tr><td><strong>Gender Gap / Press / CPI</strong></td><td><strong>131st</strong> / <strong>157th</strong> / <strong>91st</strong></td><td>WEF / RSF / Transparency Intl</td></tr>
+                  <tr><td><strong>Swachh Survekshan</strong></td><td><strong>Navi Mumbai (#1)</strong></td><td>Surat (#2), Vijayawada (#3)</td></tr>
+                  <tr><td><strong>BRICS / G20 / COP31</strong></td><td><strong>India</strong> / USA (Miami) / Türkiye</td><td>18th BRICS (New Delhi); SCO: Bishkek</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 6: MY NOTES & SECURITY -->
+      <section id="view-custom" class="view">
+        <div class="section-split">
+          <div class="card">
+            <div class="panel-header">
+              <h3>My Custom Cards (<span id="customCount">0</span>)</h3>
+              <button class="btn btn-primary btn-sm" id="addCardBtn2">+ Add New</button>
+            </div>
+            <p class="muted small">Save daily world news items, State Group 2 schemes, or mock-test mistakes. Synced to your private store.</p>
+            <div id="customCardsList" class="mini-list"></div>
+          </div>
+
+          <div class="card">
+            <h3>Private Access PIN &amp; Data Backup</h3>
+            <p class="muted small">Keep this hub strictly for yourself with an optional PIN lock, and export/restore your data anytime.</p>
+            <form id="pinSetForm" class="form-stack" style="margin-bottom:16px;padding-bottom:14px;border-bottom:1px solid var(--border);">
+              <div class="form-row">
+                <label>
+                  Current PIN (if set)
+                  <input id="pinCurrentInput" type="password" inputmode="numeric" placeholder="Leave blank if none" />
+                </label>
+                <label>
+                  New PIN (blank to remove)
+                  <input id="pinNewInput" type="password" inputmode="numeric" placeholder="e.g., 2468" />
+                </label>
+              </div>
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;">
+                <span id="pinStatusMsg" class="small muted"></span>
+                <button type="submit" class="btn btn-secondary btn-sm">Update PIN Lock</button>
+              </div>
+            </form>
+
+            <div class="backup-actions">
+              <button id="exportBtn" class="btn btn-secondary">Export Backup (.json)</button>
+              <label class="btn btn-ghost file-btn">
+                Import Backup (.json)
+                <input type="file" id="importInput" accept=".json" hidden />
+              </label>
+              <button id="resetProgressBtn" class="btn btn-danger-outline">Reset Study Progress</button>
+            </div>
+          </div>
+          <div class="card">
+            <h3>RBI Rates (Dec 4, 2026) &amp; Budget 2026–27</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Indicator</th><th>Current Value</th><th>Key Note</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Repo / SDF</strong></td><td><strong>6.00% / 5.75%</strong></td><td>+50 bps hike on Dec 4, 2026</td></tr>
+                  <tr><td><strong>MSF / Bank Rate</strong></td><td><strong>6.25% / 6.25%</strong></td><td>Repo + 0.25%</td></tr>
+                  <tr><td><strong>CRR / SLR</strong></td><td><strong>3.00% / 18.00%</strong></td><td>Of NDTL</td></tr>
+                  <tr><td><strong>UPI Lite / DICGC</strong></td><td>₹1k txn, ₹5k wallet / <strong>₹5L</strong></td><td>Per depositor per bank</td></tr>
+                  <tr><td><strong>Fiscal / Rev. Deficit</strong></td><td><strong>4.3% / 1.5%</strong> of GDP</td><td>Budget 2026–27</td></tr>
+                  <tr><td><strong>Public Capex / Exp.</strong></td><td><strong>₹12.2L Cr / ₹53.5L Cr</strong></td><td>Nominal GDP: 10%; STT: 0.05%</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>2026 Awards, Global Ranks &amp; Summits</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr><th>Item</th><th>2026 Winner / Rank / Host</th><th>Key Detail</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Nobel Peace / Lit.</strong></td><td>Navanethem Pillay / Anne Carson</td><td>Medicine: Optogenetics trio; Physics: F. Halzen</td></tr>
+                  <tr><td><strong>Nobel Chem. / Econ.</strong></td><td>Kagan &amp; Soai / Hall &amp; Woodford</td><td>Asymmetric catalysis / Macro models</td></tr>
+                  <tr><td><strong>Booker / Intl Booker</strong></td><td>M. John Harrison / Yáng Shuāng-zǐ</td><td>The End of Everything / Taiwan Travelogue</td></tr>
+                  <tr><td><strong>HDI / UN SDG</strong></td><td><strong>127th (0.700)</strong> / <strong>94th (68.3)</strong></td><td>High Human Dev. / Highest-ever SDG rank</td></tr>
+                  <tr><td><strong>GII / IMD / CCPI</strong></td><td><strong>38th</strong> / <strong>44th</strong> / <strong>28th</strong></td><td>WIPO / IMD / Germanwatch</td></tr>
+                  <tr><td><strong>GHI / Happiness / GPI</strong></td><td><strong>100th</strong> / <strong>116th</strong> / <strong>127th</strong></td><td>Serious (24.1) / SDSN / IEP</td></tr>
+                  <tr><td><strong>Gender Gap / Press / CPI</strong></td><td><strong>131st</strong> / <strong>157th</strong> / <strong>91st</strong></td><td>WEF / RSF / Transparency Intl</td></tr>
+                  <tr><td><strong>Swachh Survekshan</strong></td><td><strong>Navi Mumbai (#1)</strong></td><td>Surat (#2), Vijayawada (#3)</td></tr>
+                  <tr><td><strong>BRICS / G20 / COP31</strong></td><td><strong>India</strong> / USA (Miami) / Türkiye</td><td>18th BRICS (New Delhi); SCO: Bishkek</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Add Custom Card Modal -->
+  <div id="modalOverlay" class="modal-overlay hidden" role="dialog" aria-modal="true">
+    <div class="modal card">
+      <div class="panel-header">
+        <h3>Add Custom Revision Card</h3>
+        <button id="closeModalBtn" class="btn btn-ghost btn-sm">✕</button>
+      </div>
+      <form id="customCardForm" class="form-stack">
+        <label>
+          Title / Question (Front)
+          <input id="cFront" type="text" required placeholder="e.g., APPSC Group 2: Annadata Sukhibhava Scheme" />
+        </label>
+        <label>
+          Prompt Hint
+          <input id="cPrompt" type="text" placeholder="e.g., Recall annual benefit, eligibility & launch year." />
+        </label>
+        <div class="form-row">
+          <label>
+            Category
+            <select id="cCategory">
+              <option value="Custom Notes">Custom Notes</option>
+              <option value="Government Schemes">Government Schemes</option>
+              <option value="Recent Appointments">Recent Appointments</option>
+              <option value="Banking &amp; Budget">Banking &amp; Budget</option>
+              <option value="Awards, Indices &amp; Summits">Awards, Indices &amp; Summits</option>
+              <option value="Static GK">Static GK</option>
+            </select>
+          </label>
+          <label>
+            Target Exam
+            <select id="cExam">
+              <option value="Group 2">Group 2</option>
+              <option value="SBI / RRB Mains">SBI / RRB Mains</option>
+              <option value="RRB NTPC / SM">RRB NTPC / SM</option>
+            </select>
+          </label>
+        </div>
+        <label>
+          Key Headline Fact
+          <input id="cKeyFact" type="text" required placeholder="e.g., ₹20,000/year assistance (incl. PM-KISAN)" />
+        </label>
+        <label>
+          Bullet Points (one per line)
+          <textarea id="cDetails" rows="4" required placeholder="Ministry / Department&#10;Eligibility criteria&#10;Recent update"></textarea>
+        </label>
+        <div class="modal-footer">
+          <button type="button" id="cancelModalBtn" class="btn btn-ghost">Cancel</button>
+          <button type="submit" class="btn btn-primary">Save Card</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="static_data.js"></script>
+  <script src="extra_modules.js"></script>
+  <script src="study_sections.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
