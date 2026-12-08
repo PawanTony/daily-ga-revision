@@ -1,4 +1,1343 @@
 {
-  "availableDates": [],
-  "digests": {}
+  "availableDates": [
+    "2026-12-08"
+  ],
+  "digests": {
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "fetchedAt": "2026-12-08T11:57:11.337Z",
+      "examOnly": true,
+      "targetExams": [
+        "SBI / RRB Mains",
+        "RRB NTPC / SM",
+        "Group 2"
+      ],
+      "filteredOut": 32,
+      "sourceStatus": [
+        {
+          "name": "Banking & RBI Watch",
+          "ok": true,
+          "count": 13
+        },
+        {
+          "name": "Schemes & Cabinet (PIB)",
+          "ok": true,
+          "count": 11
+        },
+        {
+          "name": "Appointments & Governance",
+          "ok": true,
+          "count": 13
+        },
+        {
+          "name": "Railways, ISRO & Defence",
+          "ok": true,
+          "count": 14
+        },
+        {
+          "name": "World Summits & Global Orgs",
+          "ok": true,
+          "count": 14
+        },
+        {
+          "name": "Awards, Sports & Indices",
+          "ok": true,
+          "count": 10
+        },
+        {
+          "name": "UN News Global",
+          "ok": true,
+          "count": 10
+        },
+        {
+          "name": "BBC World",
+          "ok": true,
+          "count": 2
+        }
+      ],
+      "items": [
+        {
+          "id": "04aef94d27ad",
+          "title": "No proposal to prematurely end FCNR(B) incentive scheme: RBI Governor - DD News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFFZc3ZEQW1zRnFkU0xldlZDRXYzakhzVVpIcXg4OHliMmxBbGxkRWpJSDNNMml3VFhKXzRYbUJlMjFuRklxS0l2VWtuUUM5U0U0UGVBT25WS2RFVkNKR3dkTnBVdXgwcXRvM1FXb1QyWFFUQWRHX3gzWXVJTVd1YW94LW51WHMxMld5Mz",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFFZc3ZEQW1zRnFkU0xldlZDRXYzakhzVVpIcXg4OHliMmxBbGxkRWpJSDNNMml3VFhKXzRYbUJlMjFuRklxS0l2VWtuUUM5U0U0UGVBT25WS2RFVkNKR3dkTnBVdXgwcXRvM1FXb1QyWFFUQWRHX3gzWXVJTVd1YW94LW51WHMxMld5Mzc1Y1FUV183MUQ0?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 09:18:20 GMT",
+          "source": "Appointments & Governance",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 3
+        },
+        {
+          "id": "7e85cc8ebd19",
+          "title": "‘Water is life’: From Guterres to Youssou N’Dour, Abu Dhabi conference opens with a call to act",
+          "summary": "Water is the foundation of life, and every human being should have access to it as “a force for development, justice and peace”, the Secretary-General told the opening of the UN Water Conference co-hosted by the United Arab Emirates and Sen",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168952",
+          "pubDate": "Tue, 08 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 3
+        },
+        {
+          "id": "c4c410fea0e3",
+          "title": "UPI: Transforming India's Payment Landscape - pib.gov.in",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBReC1CZ2NIVGNWN3J1MGNmTEE0dzc3UFVJRGdWM196a053MTc0S1g5eS1WTllBNFVOa1lVbUtMMk85Y0RCa2lCdDBtQ29wRHF6VTVfVnhmb2NGREFVbGhfV21xWUk4YkJuNWctb2tER19NUjlaVl93?oc=5\" target=\"_blank\">UPI: Tr",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBReC1CZ2NIVGNWN3J1MGNmTEE0dzc3UFVJRGdWM196a053MTc0S1g5eS1WTllBNFVOa1lVbUtMMk85Y0RCa2lCdDBtQ29wRHF6VTVfVnhmb2NGREFVbGhfV21xWUk4YkJuNWctb2tER19NUjlaVl93?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 00:13:38 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "d58c2558e3a7",
+          "title": "Two years on, RBI Governor Malhotra faces the twin tests of inflation and rupee - The New Indian Express",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNYklGZnFzX0NXVlo0VVhXb0c0YVgxbThkVzdxbXVaZnprb2RNeDRkN2hycEJJaXdrUjBhSW56S29BbTN6T1pfSDhySFhGOVhFbDVzSWxIN1F2NlU5NWtjZUwyMHJveGRzYXp1U1Z5MzQyLW1XdDZWdmVqR1QxMi1jTU5haGxSRWM1WG5TWD",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYklGZnFzX0NXVlo0VVhXb0c0YVgxbThkVzdxbXVaZnprb2RNeDRkN2hycEJJaXdrUjBhSW56S29BbTN6T1pfSDhySFhGOVhFbDVzSWxIN1F2NlU5NWtjZUwyMHJveGRzYXp1U1Z5MzQyLW1XdDZWdmVqR1QxMi1jTU5haGxSRWM1WG5TWDhscC1DMkxwNC1jOTFJd09QRHdjQVZudVlHQnRpQmVZVkdnSFgzZlZNeE8td3o4T3ZZR3hpMTA0VG5sZFBlUU3SAdoBQVVfeXFMTjBFTWhZcXhLMHlnNjBsb2ZmOUVqWW9PRzZCVUVtMHlfRzZ0Ym51b0tzc2ItMEFUV2U1VXhyTnFtQkxGNnpJV0VvZjR3dmo0bUItZWdLYTItUk5KOHhXVTZBeEdvNkdzZzRCakY2TVNFVEt3LUpsMDFmVkxQX0ptLUN5cmZYYkw3cXFOWXZ6NmNNSkZfN1FpTEVvanlPNDFlXzNpd2tRVk5GZXVaZ1B6ZE9ZcjVQRXZpRVk2Q2txakpQcjZIWGc1Z2NIb3VnWC1icTJpZGk0SEN1LWc?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 02:36:55 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "102f8e63e17c",
+          "title": "Pradhan Mantri Samajik Sahayata Yojana (2026–2031): Fiscal Continuity, Statutory Alignment, and Expanded Divyangjan Coverage in India’s Social Assistance Architecture - IMPRI Impact and Policy Research Institute",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzU0Zml3LVNHTG9yLTBIWWw2Q2t0cHlFTjd3LTdqUVNoOVpZRU1vcDFLQzBXd2VOSzF0alJrcDlXdEdtNU1GY0llN2c5bXl0Sm1FbktMNkNGQ3NOdHpZVGNuOTBVVjN3Z2hWX2ZhM01wd1NDT0JvS0UyZFM5U0s5NDdkS21JYzRrUFE?oc",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSzU0Zml3LVNHTG9yLTBIWWw2Q2t0cHlFTjd3LTdqUVNoOVpZRU1vcDFLQzBXd2VOSzF0alJrcDlXdEdtNU1GY0llN2c5bXl0Sm1FbktMNkNGQ3NOdHpZVGNuOTBVVjN3Z2hWX2ZhM01wd1NDT0JvS0UyZFM5U0s5NDdkS21JYzRrUFE?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 22:33:34 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "768693f8be3e",
+          "title": "RBI needs to adapt supervision for agentic AI, deputy governor says - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2NpZjZBVld3aDlBbE9RWWxZX2VWa2lZbGZ1V25GNkRkbXN5UGl0eDd3a2pGVzdDOVFQQmwyOEF5TFVXQ18xZ0JHZS16bHh3ZF9zeXJ0aW8wU0xVNzBKRndBVi1IZzVacS1pTlZtMWU2YWhtNDJVcFJGYkF6UG1SWkowcW9leUs3anUyQ2",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2NpZjZBVld3aDlBbE9RWWxZX2VWa2lZbGZ1V25GNkRkbXN5UGl0eDd3a2pGVzdDOVFQQmwyOEF5TFVXQ18xZ0JHZS16bHh3ZF9zeXJ0aW8wU0xVNzBKRndBVi1IZzVacS1pTlZtMWU2YWhtNDJVcFJGYkF6UG1SWkowcW9leUs3anUyQ25BS28tX08wMlY3R21Zak03RjlMMXh5VjZDbUZBbG8?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 15:06:15 GMT",
+          "source": "Appointments & Governance",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "16f656f73a6f",
+          "title": "Plastic Notes Coming To India? RBI Governor Sanjay Malhotra Gives Big Update - NDTV",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2RUTGxqbldGdmZ0eFdod040S1FaN0E2UUJMM2E1WnMxNk1JOTRISTh1OGFzQ2xlOEZrZTlIdEtWaUlpMW5idEQ4MG9SNG5XUXVRM3JQZk0yMmFKN2k3OVdaQzZzLVhYSU54V2Z3MS1PTnpDT3JJVEgwMkxNX0hyU3NkVGVUMWhQMC1KVi",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb2RUTGxqbldGdmZ0eFdod040S1FaN0E2UUJMM2E1WnMxNk1JOTRISTh1OGFzQ2xlOEZrZTlIdEtWaUlpMW5idEQ4MG9SNG5XUXVRM3JQZk0yMmFKN2k3OVdaQzZzLVhYSU54V2Z3MS1PTnpDT3JJVEgwMkxNX0hyU3NkVGVUMWhQMC1KVi1OejdnSGQ3Q1ZhRzY0N0Q3U01xbFc5dkpucWhTMFJUcTJYNWxhWXptdUdrVnZn0gHDAUFVX3lxTFBNMWs3VHR3aHMtS3dlSFBJMEtiRVpiNzRfTnZ0b0Z4azNNdWtsZDE2QTZDWFRncEJ2aS0zTGFyX1VKRjBBXzJTcEJqbkcwTGU3eHY4ME1IcWkwVjUyeE9reU1Pa3Y1TE04bkJDTVZnM0laaHlycGZoWW1EWUtsUlFFejZCZzRVbDF1MUE2YV8xVlY1Z19UeERKT3BPN0VVdm9JWWlKSGlLaW1EM2RwY0ZEc3NSZ29mdzNrT3VKajZ6eW9vVQ?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 09:05:07 GMT",
+          "source": "Appointments & Governance",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "b90c412d6533",
+          "title": "Agentic AI could blur customer consent, RBI Deputy Governor cautions banks - CNBC TV18",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZmRIWGhxN3RDZDNncFBlRTVwZ1ZzUlhqbnVDdnNVSnYydG9ZNzEwMHFJMGtEX2pGSDk3V2Y4bXRJRjMwLVJvYnFDTndjcHdUcHluTlNNdmRFNXU5RHl0VGM5d1M5NFFuVVdRemFrQTlCNHJnQVBLb2VOejVtTGN6Z3JYSGhaejBzaXl4bG",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZmRIWGhxN3RDZDNncFBlRTVwZ1ZzUlhqbnVDdnNVSnYydG9ZNzEwMHFJMGtEX2pGSDk3V2Y4bXRJRjMwLVJvYnFDTndjcHdUcHluTlNNdmRFNXU5RHl0VGM5d1M5NFFuVVdRemFrQTlCNHJnQVBLb2VOejVtTGN6Z3JYSGhaejBzaXl4bGh4aXo0Z284dE8yVFhIdjJlS05TVzR0dm5DQUZ5ak9CU0hPR2ZmaVREdHE3UnZreE9SaXV3ckFva0F4dFRHMUxCRWItcy1BaWRpUW1JTnlHVEFYR1J1bDlDd9IB6wFBVV95cUxPemJYZ0IxMjJtMVl4Q1VEb0xKOE4yanhUbHpGU1lPeDg3RFdWMHF5UV80ZHNNX01hNnc4OHlTY0EwOVlBUGp1V05Qc19UX0MwdVBEUlVWNDFoM1l1d3BDcF9EejRyN3JSc1d5WDhmNEdCZ3EySExOLXI2RmxpSHY1c0lWRktVNVRQeDUyTGE4S25QbFpmUU5XX200N19DRHdtdDMwNU5pVnNyLTdJT0R0MS0wSmxDNXhiNlBjbF9NanlTcEJlbXZ6V1pmU2thUGlrQ3loU3VabDEzbkxVRWItZVdpU1Y4WGthcTFB?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 06:42:46 GMT",
+          "source": "Appointments & Governance",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "3ec05c46723e",
+          "title": "New Rs 10 and Rs 20 polymer notes may enter circulation in 2027, RBI Governor Sanjay Malhotra reiterates timeline - Industry Odisha",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU93OFgzLXBXcS13RzJBaHFRZnNVNk95R2p1czRqNWNmZUJ5LU1FRUxqTUtwaFFVeFZZUXI4cTl6ODNIZjdkbWhuMWpSZ0ZacGEtZ3NfZlRhZGdSbjVVU2w1eUtDUHpzWGlpUXBOYzBuQWhEdWVrVFhldGJaa0Z3YndGeXpKZnRDUHg3QW",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZU93OFgzLXBXcS13RzJBaHFRZnNVNk95R2p1czRqNWNmZUJ5LU1FRUxqTUtwaFFVeFZZUXI4cTl6ODNIZjdkbWhuMWpSZ0ZacGEtZ3NfZlRhZGdSbjVVU2w1eUtDUHpzWGlpUXBOYzBuQWhEdWVrVFhldGJaa0Z3YndGeXpKZnRDUHg3QWI0U1VMV1BscGVrVnljb1VWVHVaRkE?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 11:00:05 GMT",
+          "source": "Appointments & Governance",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "0312004b49b9",
+          "title": "India's RBI Governor Sanjay Malhotra Says Listings Could Cut Risks at Large Shadow Lenders - TradingView",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZjM2ZTlWYmdUSnVjM1JLNmEtaDhEd2Z6V0FYaF9YS2RzS2V0bXBsa0w1NjlmV0FKZk1GUUQwT2Q1dDU4U2xVVVR4N2V1bVBkeVVUeThIbWRaRW4xdkxnOGpyVkp6T0FPSWNnZzVGM0xmbG5ReVhCNzYwY0Yxd05VSHR2c3BTRmNrU3ZVYz",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZjM2ZTlWYmdUSnVjM1JLNmEtaDhEd2Z6V0FYaF9YS2RzS2V0bXBsa0w1NjlmV0FKZk1GUUQwT2Q1dDU4U2xVVVR4N2V1bVBkeVVUeThIbWRaRW4xdkxnOGpyVkp6T0FPSWNnZzVGM0xmbG5ReVhCNzYwY0Yxd05VSHR2c3BTRmNrU3ZVYzd4Z0lWS2dFb01BX1pCSHlfMTR2R1p4cFFBa1ZnSDB1QllEb2I2TWhCMjZSTUljUXpuNk4tTXBwYkFQZjdJbUJCSTIyblRyNEt3bXF5Tk5teTNtLXh5QmJaTVNO?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 10:06:03 GMT",
+          "source": "Appointments & Governance",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "38a945e9a36e",
+          "title": "Myanmar Ambassador to India H.E. U Aye Min Htwe Pays Courtesy Call on the Governor of West Bengal during the ASEAN Working Visit to Kolkata - နိုင်ငံခြားရေးဝန်ကြီးဌာန",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLVNOdnk5TzhsU1A4OHZ5RGh3bENFcU0yZGRUcjluQW1vTFp1VGhSdXZyb29Jc0cxdmFjb1NxN2hZcDAtZ3BtM3ZBNldjUWxOZnk3Y0MxaDl6WU1Wa1hEMWYtSkJrWGVWeFc4RUQ1N3o0ckc5ODFqMDNPUnRRMDRBVXRfMFpOLWg3ZHNsaV",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLVNOdnk5TzhsU1A4OHZ5RGh3bENFcU0yZGRUcjluQW1vTFp1VGhSdXZyb29Jc0cxdmFjb1NxN2hZcDAtZ3BtM3ZBNldjUWxOZnk3Y0MxaDl6WU1Wa1hEMWYtSkJrWGVWeFc4RUQ1N3o0ckc5ODFqMDNPUnRRMDRBVXRfMFpOLWg3ZHNsaVk4MXdsdnozY1pQbWxoeHNaSG11elhObGtUNU5qRWRsY3NsWndIWXE4UTduZXp5cFI3RTdCanU0LXJDNVVySElWZjJiYkozSFVEcDR3cDcyS0ZVZ1dGY2pheWw1WDR6Y1lON0d3MGtJa2x2OUF3?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 02:49:15 GMT",
+          "source": "Appointments & Governance",
+          "category": "Appointments",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "c61cbb0e4f17",
+          "title": "Thailand Banks Flood Study, Hospital Aid and Tax Treaty at IMF Meetings - Nation Thailand",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zN3RTbDJ1eF91MmxoSS02bDJjMFRCOWFVSHhjakM3dW01bVRPemI2azdSMXpiTkllaEhsdE1NejdGQ1pab0dzZ3U1Y09EeGo5OTMySjBnbjFYaDAxaVl1VVJOakw0OFE?oc=5\" target=\"_blank\">Thailand Banks Flood Study, ",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5zN3RTbDJ1eF91MmxoSS02bDJjMFRCOWFVSHhjakM3dW01bVRPemI2azdSMXpiTkllaEhsdE1NejdGQ1pab0dzZ3U1Y09EeGo5OTMySjBnbjFYaDAxaVl1VVJOakw0OFE?oc=5",
+          "pubDate": "Sun, 18 Oct 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2",
+            "RRB NTPC / SM"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "876bc10a9423",
+          "title": "Live: Myanmar crisis in the spotlight",
+          "summary": "The historic ruling by the International Court of Justice (ICJ) in the Rohingya genocide case is now a test of the Security Council’s ability to act collectively, the UN Special Envoy on Myanmar told members of the Security Council on Monda",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168947",
+          "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "dcf583eb59ca",
+          "title": "Guterres: International humanitarian law under serious attack worldwide",
+          "summary": "The spike in civilian killings, destroyed hospitals and schools, the use of hunger as a weapon and blocking humanitarian aid are signs of a serious attack on international humanitarian law, UN Secretary-General António Guterres said on Mond",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168944",
+          "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "Appointments",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "f458e3f9f37f",
+          "title": "‘Paralysed’ Security Council stalls UN chief selection",
+          "summary": "Deep divisions among the world’s powerful nations are the main reason behind the Security Council’s current failure to select a new Secretary-General, UN chief António Guterres said on Saturday in Qatar ahead of ending his term on 31 Decemb",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168937",
+          "pubDate": "Sat, 05 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "Appointments",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "ae5cd2dff628",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
+          "link": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Tue, 08 Dec 2026 10:21:37 GMT",
+          "source": "BBC World",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 2
+        },
+        {
+          "id": "980229cb1415",
+          "title": "India’s blue-chip comeback may gather pace after RBI rate hike - BusinessLine",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxNSjZfRVEyR3lQcTlPemNhQ0NMek5IYU5nY2RHQzJrSDBESXViclZ2VWNqV0lQZUZxc2FpR2lFMkF3V0VNNUNmczFaVjB0RWo1aWkxeC02dVZDNHRrSkZGdVlRd3IwbUZPeHRrZV9YcUtiaC0tQjNhVFcwQWNpajBKRW10ajVmUFhNVHdMaD",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSjZfRVEyR3lQcTlPemNhQ0NMek5IYU5nY2RHQzJrSDBESXViclZ2VWNqV0lQZUZxc2FpR2lFMkF3V0VNNUNmczFaVjB0RWo1aWkxeC02dVZDNHRrSkZGdVlRd3IwbUZPeHRrZV9YcUtiaC0tQjNhVFcwQWNpajBKRW10ajVmUFhNVHdMaDVOY2JKYnh1a3NLazlmeGVmeDNqclVKOUMyZFRSMHdralBZMzlhZHVMUzBrRDU3bUdDUHZBazRM0gHLAUFVX3lxTE1GMWNOaW5iUjFUNldXT1VjWVNFYVhuQTBPNTBRNzBDR205TDNlMzVGOWU4YWpxOE5HT053NUVxcjBYM0dOOThCOTlxNTBPcFVRYnoydkJQZ09fZTZtbFY1UUMyalNOcmkwaWRzRWh5cnlmTUR1TzRrdFJ1SnYySHpaVXExb2pmT25hMnNHbldZUllaclJGRi1aUGJuV0NuRnFCTU9pczd6WUVBamxfQ2hhTGloZnJaRjNZOXBKakNuazI2algwNnVldlEw?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 03:52:23 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "50ab5f77ae00",
+          "title": "RBI's 50 bps Rate Hike: What It Means for India's Residential and Commercial Real Estate Markets - ANI News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbmZwYkVxWXdxUjVrVGlzTDA5WnhNVmRfRWFWZm9tV29TMHRLdW9wQUlMd1ZUdHpadk1LN2Fud2ROZ1UxTkQ1YW1KOVBWTTFUOXgtS19jaVBWeldqSm54R19yeThlOU9jWWVLVjhQNGd2blBxZGZRQzNLLTltaURBOG1FV3BWczExMGc4Zm",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbmZwYkVxWXdxUjVrVGlzTDA5WnhNVmRfRWFWZm9tV29TMHRLdW9wQUlMd1ZUdHpadk1LN2Fud2ROZ1UxTkQ1YW1KOVBWTTFUOXgtS19jaVBWeldqSm54R19yeThlOU9jWWVLVjhQNGd2blBxZGZRQzNLLTltaURBOG1FV3BWczExMGc4ZmRvS2xDUXR0VFp0NE15M2JCeGlZNUttcHVoZjFNR1B6S2xzbU9Tb1NMNTVKMkxCN2FsSmIwY0tDV2pKbDRvN25LUVhZSTlNZDFIeDNJLWpN?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 10:52:00 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "c026912231c0",
+          "title": "In 2007, India spoke of plastic money, now twenty years later RBI is looking introduce India’s first poly - The Times of India",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyANBVV95cUxNcFozWTFHNERjTzd0bjg5MDBPM3hrZHJzRFlzUk5XS1dzbkFkLWFtaFhLd19Eb1Y1bXVwNlJLVjZIZ29LV3NkSjRXU2ZjRWNsRjB3MTc5cnZKSndGSERWUUlpUUd5dURnWTNsU2U4WVhsYmNJbHhzQ20xRnQxTTdKQ0ZFc3BVUWdfMVhLRH",
+          "link": "https://news.google.com/rss/articles/CBMiyANBVV95cUxNcFozWTFHNERjTzd0bjg5MDBPM3hrZHJzRFlzUk5XS1dzbkFkLWFtaFhLd19Eb1Y1bXVwNlJLVjZIZ29LV3NkSjRXU2ZjRWNsRjB3MTc5cnZKSndGSERWUUlpUUd5dURnWTNsU2U4WVhsYmNJbHhzQ20xRnQxTTdKQ0ZFc3BVUWdfMVhLRHZvMUdaNTgwN3h0TW53SmpEMjczWk8tMGtGV3BBTi1nc1p6NGVGZldlSURHUGNVWXFnQzNYM0x4aXA3eHNEUnpFZlo0T2Q3S3pGd01BVHQzTzkzVWJOZEx4WGg4Wmt2SFVzZ3o1cktUYy1EbEdGeTZRYllraGJDVzZhZGZfc2QzdWptRmFJalF5bXNFdElySmRicG5kYlFCbGlGRkVBMWxBb1h0eVpoMWJaTjk1cm5Yd3NibnhPdU9QU0tVMEFmMUlDTlljZmt6YzJRTGFxNnJocHdmUTNtTVI4bVFoMXZ0R2F2TllUWXJNdkIyMVQ4dkgyYVFDMUM4aGZXTFpCTDBGcU0tVUNsUTZ4NFNwWS1ENmhNREZCYUlfOXUzelR4TFJ2LVE5M0ZCV3h0Sk9Bb1YxZWxWMC1RRFNvN1LSAc4DQVVfeXFMTzdDT2p3ek5HcWJVTG1SSFE4eXphOUZEUkViNUNQTG92RXR2NDJia3A4Qmkybk8taEExTkZMck80eXRzellCRE9PM1lSRnlRUjVUM2lBeFY0N1R5SEpkVEpla2hmSHJobVZINUd0NzZLbFFIVWFIWVl4bmJDclQ3VmM2YmFmRnQ4RjZXQ0ZDNU5jTVV3UkNtU0FxTGRsdUlmRW9tTENLVGxWb0JuWlFyYkZVd1c3d2ZBSF91Vm5PampnTlEzQmJiUDdEYUJqbWtnZnVQZXVfOGZmd3ByWUlVaWlKaW4yOFRIQXFDWmNucjdndHR2d3FpTVRVbUdUdFZIRjVvdW5Mem1aeFlXWkhpYTFpSWljeGJFdDVubDR5OExiVnVqRlJiS1doTjNuN0Q0NHVndjlicUUxZ1FZeUZ6TV9ibURUNDk4ZktxWEUtb2lQZXZxeTktWElBakZ0UF9ZUy1HTGdqTG0yTmtpQjA4VGVmYjZ5YWdYSE80MzhmS3MyNkEzSjlialh1X1pyZ0tZMVZEdkxkT3FDOW5idXMyRFhqS2JKYkpRbjdfUkp0dHFhRDRfNEY0LTdwUm9wcVNOOEhyNUdSOVFWMU1zSkFB?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 03:31:00 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "ae8f356d0620",
+          "title": "Can India's RMG industry weather RBI's latest repo rate hike? - Fibre2Fashion",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFN1QWlmeHhJMS04ZGl4U2V1aGpUYUcwcGVFWlBJSjdBU1F4TGZVd3ZPNExWeWFCTjBsMnJwaHprSEVUZl9QQm1VazZIYUVBeEtpakpyX3VtaFFuemlKUVdCYjF2bHhxUEJyWW5oOTBkU2c2N1dsay1uWUJQMDl4ZlR4bzI4LVF0ZHc5Sk",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUFN1QWlmeHhJMS04ZGl4U2V1aGpUYUcwcGVFWlBJSjdBU1F4TGZVd3ZPNExWeWFCTjBsMnJwaHprSEVUZl9QQm1VazZIYUVBeEtpakpyX3VtaFFuemlKUVdCYjF2bHhxUEJyWW5oOTBkU2c2N1dsay1uWUJQMDl4ZlR4bzI4LVF0ZHc5SkdvS19aQWUwWHUtVkh4NWRBRnBZMHlFczRiRzlJc3Q5SmdzMkRVdGVHX3ExcFFFUEFoX0ZzQlVjdHRMQlNraks?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 02:36:11 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "9c7a93447c38",
+          "title": "RBI Rate Hike Impact: ICICI Bank, PNB, BoB Among 9 Banks To Raise Lending Rates - ETV Bharat",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLUpZY19HTkRHbFlCZTNDYXF5b2hxejBXLS13Y3RURllSXzdQcHZnNGIzYi01OWxIN1ZqWGtFLVJTdVlZNkZ0VURFT0FEc0kxQjB3QUVtZGk3SDlnclJpMGgxMUJnMzBEcWpjV1R0MEMtWnhKbmY3cEo0RnpQUmZaZnJXYkxtTV84S3R4Zm",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOLUpZY19HTkRHbFlCZTNDYXF5b2hxejBXLS13Y3RURllSXzdQcHZnNGIzYi01OWxIN1ZqWGtFLVJTdVlZNkZ0VURFT0FEc0kxQjB3QUVtZGk3SDlnclJpMGgxMUJnMzBEcWpjV1R0MEMtWnhKbmY3cEo0RnpQUmZaZnJXYkxtTV84S3R4ZmVReDhzb054a1FleGs0LVY0V09oR3Vlc0FvM3ppU0dQTFRhZHhpdGNNUHJHN29wTkxzSE95blBzd3Iyc9IBzgFBVV95cUxPblFtaUhSY3VNQ192aFJiczBvbGVhZEx6aWEtOEZuYXk1aUxsWXRUU0EtdGVmQ090enpSRWdKclk2UHdpN2tYd2o2VGI0eGhJVUZPSWhkQ1pXd2prUjQ0UjBpRE4tVWJlcDNyMG9yM1Z3SW96eU1kdndUMU9BVXhEallzMFRLUG54bjd0VFlqbW13akM1UDNFZnE4NkZwaGQ1ZnFOQmlZdGhjY1hfQjUxU1R2dDNlYmZTQnpXd1hJVW5FckhYVkR1TTRXQlEtdw?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 07:54:00 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "2dc3389b05d6",
+          "title": "RBI raises repo rate by 75 bps in two months: Is India risking an artificially engineered slowdown? - Business Today",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVGJZalNBRllFZWdCaWN1T2htY2dqRTNDRWZvSUhudHV2UVdVZjJnVWxveGt3c1hmSDRmMnhmbWpOZzdKMFRwSDB4aVlXRUcxcFhUX0JhUG9HM0Z5TnpTcGVSVWppRnJWOWpfSG8zMHFnTm5qamE0LUczN2tBQXpxeE5ZeWxEejRMN2sza0",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVGJZalNBRllFZWdCaWN1T2htY2dqRTNDRWZvSUhudHV2UVdVZjJnVWxveGt3c1hmSDRmMnhmbWpOZzdKMFRwSDB4aVlXRUcxcFhUX0JhUG9HM0Z5TnpTcGVSVWppRnJWOWpfSG8zMHFnTm5qamE0LUczN2tBQXpxeE5ZeWxEejRMN2sza0JUYkJDU085S3R3cnlTbTJBZ2tDVnh0ZjBiM3E2VFpGMkpSRlBNaGVLTHJfaW9aUmJoWE1mNmdCNERMa3FoR1piRXZteFMxeVpIVjB5bThWZFRodENPeUF5X1M3YkRETmtMSWtrc1pXOGpTa9IB_gFBVV95cUxPMXlrY1VqdFJmZHVpbzJWWWlIS2UtaUZYbTZTa3NXZGxNQThCQy1vQkxEUWNna3ZoUXNtMUlEMTdhVlhzN3doRUJqR2xkREM0S0dNY21rN0MtcjRDeGRHbFVYMjdVME8xOFBmQ2xtWVdLeGE1Znlmc2I4SGFxRVNzdGoyWkg1Vzh2VFlWZEt5eE81Nzc2djJXbzFPWWhwRmJncFV4Rm5rVS1QVjFIOFZ1Z1JjVXVqRmh4SXVIcXVUVS14RFdXQm1rOHNKWUhEaUxVRFlJcTI2TEd3MmdDTjlmbWpBOHFveUE2aVFfakJqc1dZNGdZOEJMT0RpN3NIdw?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 05:49:06 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "8527561fd95f",
+          "title": "India’s blue-chip comeback may gather pace after RBI rate hike - TradingView",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0p0SFo4S0V5a0p3T1JYWUdkRFNmcWNpbDRwMnlsRU52RjlvNjIycUl2cXpjVi1aeDk5N2ktZ3ZQOXFRM01nREdjS3JoNEcxaC01RkIwR05VLUQyeHFOa05jSTJZN3NGNGd3RlVtWnRuYUdjWUFsd2ljTVlHLURNSm5ZU2k0QlE1SWlZWD",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0p0SFo4S0V5a0p3T1JYWUdkRFNmcWNpbDRwMnlsRU52RjlvNjIycUl2cXpjVi1aeDk5N2ktZ3ZQOXFRM01nREdjS3JoNEcxaC01RkIwR05VLUQyeHFOa05jSTJZN3NGNGd3RlVtWnRuYUdjWUFsd2ljTVlHLURNSm5ZU2k0QlE1SWlZWDNHUTA5T1BFa3lsanlxUUtUbnRlZ212RjdERVVFdG1fRVQ4Z0NJcVl1aWxVdlpv?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 04:06:00 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "0a5b3657da40",
+          "title": "RBI Fines Himachal Pradesh Grameen Bank ₹58 Lakh for Regulatory Violations - FF News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2tMeHZkN3IwUWo2QjFDbXFMdVJfWUlUQnVEMmthSFF1NmpkV2tVOU9CZThpa2RSdEg0TFdnUmszVjdlZUtQbmExaHlicFFIYTVkQWs2Um5xcFVMUFgtMDNJLUt1eTJIQVBBM1oyd29ZZm04a054YnlMUkVaMzV2ZG9xbU9XcXRZVEg1dH",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZ2tMeHZkN3IwUWo2QjFDbXFMdVJfWUlUQnVEMmthSFF1NmpkV2tVOU9CZThpa2RSdEg0TFdnUmszVjdlZUtQbmExaHlicFFIYTVkQWs2Um5xcFVMUFgtMDNJLUt1eTJIQVBBM1oyd29ZZm04a054YnlMUkVaMzV2ZG9xbU9XcXRZVEg1dHRXYjFIUnkxN0RvWG5xcw?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 03:04:43 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "0854e5f8bc97",
+          "title": "Sebi, Meta partner to flag investment fraud on WhatsApp via 'Scam Alert' - Business Standard",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcGxUdFJvN0R1M0ZMZWJtTFhwMGJseTlPT2c0UGcwTEhFM1N4VUl2YTctV1MwT3FaQWtSdHlwN2tabjZ6ZzNyV2pJUHd1QnkybVpXX1BGUjZldElHRjdqdUJ1LXJ4V3N3N1RFZThqZ2g3RmgxVzVPNmNnT3lGN044eV84Z2J2VVpIeXZxbE",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcGxUdFJvN0R1M0ZMZWJtTFhwMGJseTlPT2c0UGcwTEhFM1N4VUl2YTctV1MwT3FaQWtSdHlwN2tabjZ6ZzNyV2pJUHd1QnkybVpXX1BGUjZldElHRjdqdUJ1LXJ4V3N3N1RFZThqZ2g3RmgxVzVPNmNnT3lGN044eV84Z2J2VVpIeXZxbEVaTk9TWGhncUo0alJVSE53NDhLM3FIUndQODg4MjlVNWI0OTNJLWZDUUk5YlBNa3kwWHlNZUZZU2VTV1ZKeGNQaVF5SGfSAdcBQVVfeXFMTTVEQVk3ZTNlTFF2dzJ3cDNWUGhiOFkyWDdUTWVLZkhNdkNUSG9XZFVoX2JwWkFTa2VzM195cG9odnRwSW5qZWxicTFSY25INlRyeHo5aUpSZFRTU3VqMldNNXZBUmh2aXc2cUlndU5vTjlmOFRianR2WUhDemZIbWRJdVZGNXJCVEVPNFpxWkowRjVyTmhTcXJqUFdfSUFqTmFWUFB1SEp5aEVka0NVVXAxZEg4RnNsV25mTlhUb3F3LURfWHVNblo4amVKdmVQWklLOWUzSTQ?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 11:08:52 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "c3260a82d2a6",
+          "title": "Meta and SEBI join forces to tackle investment scams in India: Know about new “Scam Alert” feature on WhatsApp - Business Today",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwJBVV95cUxOaXBydTZiZFlULW02eDFOalVjaXlIc1F2X0diT01RYkVnc3EtNDhwSW5DajJ5Rmpkb3FqYUVLclR5QnJJUXBGZ1ZMMWhWYzBlaFRlN1pkc2FJMlpLQmQ4OWhwaUpiM1RtRlk4Ny10RmVKcXBIMFhKcFdDUHVGOEJxR3RPS0swalI4TGNQQ2",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOaXBydTZiZFlULW02eDFOalVjaXlIc1F2X0diT01RYkVnc3EtNDhwSW5DajJ5Rmpkb3FqYUVLclR5QnJJUXBGZ1ZMMWhWYzBlaFRlN1pkc2FJMlpLQmQ4OWhwaUpiM1RtRlk4Ny10RmVKcXBIMFhKcFdDUHVGOEJxR3RPS0swalI4TGNQQ2lteUozVG4wNHNFbnBLUzQ3Ym1uOW9fYVRiQnl3RHg2LUhHRTV2RlViV3RiZXRFZjF0c1ZqRHR1RG5ZaWxjd3R4VzE0Wko4bktTRDFrR2RIcndKQ0ZQbi13NS1jTUcxNFBfX0FoUTFzVF9SdEYtTVY1SlhMdEtWb3BtY9IBjAJBVV95cUxQMjBBM3VIVnlKUWlwalpiTTAxNVdzaHJUbUZMamZKN3hibm1PeEhvOEUwZE5Gd1V3ZzMzQ2ZtWTBoYjFJOW1mLXZKc1hvRTZ0OW1QdHE1cWhqSGp4VWVCUm9jaGZxejFYVk1yWGJFeHhDV0p4M2FlLUVoQ0pERF81WVpQZVhxZ0tKaFZPOTJJTFZXLVVBNTA3Zy1LbG9rd2hHbEhXcHhLTGJyQ3U0RjNzNVlYejc0T1BHcjVzZlk2UTg4UzVMWkIwT2ZOZWxtUEFQQnZJaHp3MTVhX0ZlcmJ0aWstR09NU0JwXzlDdTFoYzdtWGFhdmFzMHIzMDRLRVMxWDJUUG42bk9JSUZ3?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 07:26:30 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "2d751a828e35",
+          "title": "RBI Said to Reduce Offshore Currency Defense After Rupee Rally - Bloomberg.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjd5QlVCSFoxd3NjdUFQNHNtM0dkdkJTY3dQMHJhbkpmTVRWNExQRVlGNzZtZl9IWm45UlVrRE43WU8tQ1NjWG40dlB3STNESEpIdGg3dVFRQXNNTFlNM3I2ejNZSUlkUWhTU3RjNzV2ZGRXRGJMaFpfbUlfUkpHTTE4RVZmLTd1Zkg0YW",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQjd5QlVCSFoxd3NjdUFQNHNtM0dkdkJTY3dQMHJhbkpmTVRWNExQRVlGNzZtZl9IWm45UlVrRE43WU8tQ1NjWG40dlB3STNESEpIdGg3dVFRQXNNTFlNM3I2ejNZSUlkUWhTU3RjNzV2ZGRXRGJMaFpfbUlfUkpHTTE4RVZmLTd1Zkg0YWV2QUg1RGtDNFVUMmVFdGFvdkNraEdvaDloNFhsaTVUTXRFb1BNWQ?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 08:28:51 GMT",
+          "source": "Banking & RBI Watch",
+          "category": "Banking & Economy",
+          "exams": [
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "28aa35192bb1",
+          "title": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana 2.0: How India is reshaping rural skilling from training to sustainable employment | DD News - DD News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRzVzR0hON0FLclVPZE1sdVlJWEtpOUZQNzMtN3FnWGpPS016Y1k4ZXBSemVwOTBkMDNCbzhueURDblhQSmg3X252NVNlYVVfY3R0cmtWUFA1SzNOd01LejJWX3hnc01EUlczcTMxZVNGWWNGUTdkbXVkX1BuNHg3bElaTU9INVVGZEFRN2",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNRzVzR0hON0FLclVPZE1sdVlJWEtpOUZQNzMtN3FnWGpPS016Y1k4ZXBSemVwOTBkMDNCbzhueURDblhQSmg3X252NVNlYVVfY3R0cmtWUFA1SzNOd01LejJWX3hnc01EUlczcTMxZVNGWWNGUTdkbXVkX1BuNHg3bElaTU9INVVGZEFRN2pKekQ4ckplTnE4N1JzRDlrZ2czTHQ3eXdWY3RBc1hVbWRrM1FfczU4c0FMMkF5b0tPNVdObGlUVmJKVElfQjhoek5BV1BVTElQZUlCc2kxWk9YaFEtNkZob2JZ?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 08:48:47 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "81ab237a987c",
+          "title": "Youth aspirations India’s ‘greatest capital’, says PM Modi at webinar on Divyangjan Kaushal Yojana - DD News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOMDl1LTdOOVBOR193c2RmYVhFZ1puUDh4Sm5STFk5RllZRnRIMlRMM2NscHhYTUVzUWVwS19sZldLTTRIRmNNMDh6OHg1WlJsbDBqb3lkemRlSHVBeWJSeklzSndITXFiMDBvNlVhem9sTURYOUdVZkRWYmgxeFkwRXpJZm8xZHZLWWJUTz",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMDl1LTdOOVBOR193c2RmYVhFZ1puUDh4Sm5STFk5RllZRnRIMlRMM2NscHhYTUVzUWVwS19sZldLTTRIRmNNMDh6OHg1WlJsbDBqb3lkemRlSHVBeWJSeklzSndITXFiMDBvNlVhem9sTURYOUdVZkRWYmgxeFkwRXpJZm8xZHZLWWJUTzF3R1o2M3Y2OWdHYkVuZktuV1cxcjJGSjZ0VHBPUGxBdGVWcktWWGMwekY3N01Rcw?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 08:35:44 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "4e9d18db1205",
+          "title": "PM Surya Ghar Muft Bijli Yojana | Complete Guide - Tata Power",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxOWjNrcVBqQ0tQNUxBUTI0aWl0RlRlYl90WnoxLWFNcHJnLU90c3EtaVhKR0c1cEhvN1VMV05EUUZwS3FsOWE4T21hWk8tU0NEUDlHVlpNcFptRzlIZTROa3dFRFVVWGQzR0JpaE95UjF0OC1UWXBwel9nanQyTDJjOXpQZlRiZ1hNam1WNG",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWjNrcVBqQ0tQNUxBUTI0aWl0RlRlYl90WnoxLWFNcHJnLU90c3EtaVhKR0c1cEhvN1VMV05EUUZwS3FsOWE4T21hWk8tU0NEUDlHVlpNcFptRzlIZTROa3dFRFVVWGQzR0JpaE95UjF0OC1UWXBwel9nanQyTDJjOXpQZlRiZ1hNam1WNGpGcGlWRWV3X0N2VnR5NDNKcVVR?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 09:02:38 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "4bedee876773",
+          "title": "PM Jan Dhan Yojana Completes 12 Years of Transforming India’s Financial Inclusion Landscape - www.pib.gov.in",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1CbEJRTXNuRGZoWVBFOFZoQ0g5YTM3VkN4a01SVXFMeDdXaUhScnI3Y0JWLWktYWhpN3JQSFlNVFY4aTJwSEhYQlNzZXRaMTdlUXNzaFlSNVdsYkt3cXd3V1k0RjZOVWtCMnhMcExuMnBHZE44VFBNdFVkQQ?oc=5\" target=\"_blank\">P",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1CbEJRTXNuRGZoWVBFOFZoQ0g5YTM3VkN4a01SVXFMeDdXaUhScnI3Y0JWLWktYWhpN3JQSFlNVFY4aTJwSEhYQlNzZXRaMTdlUXNzaFlSNVdsYkt3cXd3V1k0RjZOVWtCMnhMcExuMnBHZE44VFBNdFVkQQ?oc=5",
+          "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "7744499d7319",
+          "title": "Union Cabinet approves ₹11,000 crore scheme to boost domestic construction equipment manufacturing - News On AIR",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFRkY1hNLUh0dE9TcHhjelo5eGtNa2xhZzJ3bmxTckF1bXRSNVNGS0xvMTRYUmtqcFhaX1RmazRvQ0JJNDlPRngzZjV2YmV3c0VIWThWRzZ6X1AwUjRYSFhHb0hKVGdFQmhwRk9VVXMtQjBMUlZvaVY0YkhReXBKbm5WTlNLV0FSLVlpWT",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcFRkY1hNLUh0dE9TcHhjelo5eGtNa2xhZzJ3bmxTckF1bXRSNVNGS0xvMTRYUmtqcFhaX1RmazRvQ0JJNDlPRngzZjV2YmV3c0VIWThWRzZ6X1AwUjRYSFhHb0hKVGdFQmhwRk9VVXMtQjBMUlZvaVY0YkhReXBKbm5WTlNLV0FSLVlpWTVoT21BMDItSy1KOWRNbjFfSl9ZYkRpbTZsZ1lxd2xSM0FqRFZDTTFPV28?oc=5",
+          "pubDate": "Wed, 25 Nov 2026 10:46:48 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "e4d8cae923ca",
+          "title": "PM Modi launches Mudra bank under Pradhan Mantri Jan Dhan Yojana - Elets BFSI",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOYVNfVDNtTDRFSnk5V0o5eW5iMEZVR0ZuVTlDSlNoTGhFVXloUVZQM2FGQWk2RHpBYjRzc1Y5eGwzUnpVcVJBT3g5eHh0eGxnWTV4emJmZzd5NjltZHpSeVA1S2xVQWdCSF9kQzJvRXN3RDVJTHBiVG9teE5ybUhiTnRRYkRadzZad2RHVG",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYVNfVDNtTDRFSnk5V0o5eW5iMEZVR0ZuVTlDSlNoTGhFVXloUVZQM2FGQWk2RHpBYjRzc1Y5eGwzUnpVcVJBT3g5eHh0eGxnWTV4emJmZzd5NjltZHpSeVA1S2xVQWdCSF9kQzJvRXN3RDVJTHBiVG9teE5ybUhiTnRRYkRadzZad2RHVGh1UWNyRnowRXVLdlZR?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 08:00:00 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "796a2c4ef027",
+          "title": "PM addresses a gathering during the release of instalment under the Annapurna Yojana in West Bengal - PM India",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQVhsUmZIdm80YVFYbUVKSmh6cjZoa0tRMXdRQnhpa25uTHFwNU81dFdvZG9UM0VwTzFyNFhSNjEtM3hTOTR1elFybXRZQXA0NEhvV2JGaVdDOFpfZG1EQ29UckR6OU1wSlI0OVZjNXlTajgyVmJGd24zaFd0VE9IVmVmRV9DVFNHTXpxSF",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQVhsUmZIdm80YVFYbUVKSmh6cjZoa0tRMXdRQnhpa25uTHFwNU81dFdvZG9UM0VwTzFyNFhSNjEtM3hTOTR1elFybXRZQXA0NEhvV2JGaVdDOFpfZG1EQ29UckR6OU1wSlI0OVZjNXlTajgyVmJGd24zaFd0VE9IVmVmRV9DVFNHTXpxSFlYQ2MwaUhLamViOGVXVFJSTk93R3BiTVpNS0ZWc29RbFdHSGE0NUR6VDVud2E0WEYxQnZfS1ZCQ2xITktENE5semVKdUU5UXJDNkFlMnc?oc=5",
+          "pubDate": "Thu, 17 Sep 2026 07:00:00 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "684ca2c2b1d3",
+          "title": "The Union Cabinet’s Amendments To India’s FDI Policy: A Strategic Recalibration - Legal 500",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVMzUWtfSkZnTHFaNDhNZ1JqTFI5WDd0bWMtVGRNYlhmX2lwREo3VDJLMWphTGdWVml2SExGQldJYmp6aDhfdkx2TGl5ekdMMXk0M3ZqakRkb3hYQ1h6VUIzcmRoejk1cTYyNXZaQ2d2MFpoWkdLQzFXWUFwdVdPcDQzOFg4Zjg2NkF6OW",
+          "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSVMzUWtfSkZnTHFaNDhNZ1JqTFI5WDd0bWMtVGRNYlhmX2lwREo3VDJLMWphTGdWVml2SExGQldJYmp6aDhfdkx2TGl5ekdMMXk0M3ZqakRkb3hYQ1h6VUIzcmRoejk1cTYyNXZaQ2d2MFpoWkdLQzFXWUFwdVdPcDQzOFg4Zjg2NkF6OWFlR3NxRGVTV3piYXlqYk11MmFtRHVFQ2VZTFRRU2lpaUt6NDlXV1hYd1lZZms1aHdHS0p1TEw3cXFCTHNpTXNYVHV1Tkhsa21uWThoSm5ibWFFY0g4d2dQVThsU1hteHUyVTB6YVMyTWc?oc=5",
+          "pubDate": "Wed, 21 Oct 2026 05:23:43 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "f05129e46973",
+          "title": "PM Modi launches projects worth Rs 19,480 crore in Assam’s Guwahati; releases Rs 18,000 crore under PM-Kisan - DD News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOOXVWMmZaN1Z2alB2RFVvTkRZZG9NNnZXOWF4LXIwTGxtLWlCOUNkeEEtem0xMVhEVFlTNVVyZklZVmZURlR1VTNPMzFzYnRLenBoX2duTDUwLWJ2QXlINElreXA5YkRMNlRUWlk2RU5KcU5rQ044bVBKek1td2RhQkxROWtoX1NvSU1Yen",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOXVWMmZaN1Z2alB2RFVvTkRZZG9NNnZXOWF4LXIwTGxtLWlCOUNkeEEtem0xMVhEVFlTNVVyZklZVmZURlR1VTNPMzFzYnRLenBoX2duTDUwLWJ2QXlINElreXA5YkRMNlRUWlk2RU5KcU5rQ044bVBKek1td2RhQkxROWtoX1NvSU1Yenc3WkgyOWdsU2V3dEJ0Y1gwbjVUeEVaOVJaUkpyMm52UDdnQjBNa1hMWWpZWXJHcG50dzdmX05GNy1wY3B3?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 08:49:32 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "07adaa4aa52c",
+          "title": "12 Years of PM Jan Dhan Yojana - www.pib.gov.in",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBielZzZndlSndtRlVZUVpOMHFYQjkyaHdSc181ZVJjTjZJQnVFQ2dJRTkyTG9SSTl1aTQ3MnAxTDN0NzZLUVNMOG54Q1VFWVhWTHFJcnJYSUk5Ylpid2RZa1NyNjE2REdsN3IzVl9BRHZPVXZhaEM3ZXZTWQ?oc=5\" target=\"_blank\">1",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBielZzZndlSndtRlVZUVpOMHFYQjkyaHdSc181ZVJjTjZJQnVFQ2dJRTkyTG9SSTl1aTQ3MnAxTDN0NzZLUVNMOG54Q1VFWVhWTHFJcnJYSUk5Ylpid2RZa1NyNjE2REdsN3IzVl9BRHZPVXZhaEM3ZXZTWQ?oc=5",
+          "pubDate": "Thu, 27 Aug 2026 07:00:00 GMT",
+          "source": "Schemes & Cabinet (PIB)",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "285133fd45a1",
+          "title": "GOVERNOR CONVENES REVIEW MEETING WITH COFFEE BOARD OF INDIA AND DEPARTMENT OF LAND RESOURCES NAGALAND | DIPR Nagaland-Department of Information & Public Relations, Nagaland - DIPR Nagaland",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNk5hX2x0WXdad2ZMUzRONm5iQWV6QmI2bXZBT295VVdpZGlWQWdHY3pYbGZBN2hQZGxjUlVpaW9xb09BVHl6RmowRVRLcmVLYnYyemtPelAzT1A3dEJmUk9yWnZodHFPSGN2X1RPbnBtb0ZnSzRKYmp0MXliaExBaXpGVWpfaVJTb2M0T2",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNk5hX2x0WXdad2ZMUzRONm5iQWV6QmI2bXZBT295VVdpZGlWQWdHY3pYbGZBN2hQZGxjUlVpaW9xb09BVHl6RmowRVRLcmVLYnYyemtPelAzT1A3dEJmUk9yWnZodHFPSGN2X1RPbnBtb0ZnSzRKYmp0MXliaExBaXpGVWpfaVJTb2M0T2U2aWxjOUNIS1d2a2NHVU5LUkhKTVJxM0xndVhJNzI3Um43YW9wZWtNby00UEtVb3ZMVUlrZ0d1NkJGbw?oc=5",
+          "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "source": "Appointments & Governance",
+          "category": "Appointments",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "aafc4a8aca5e",
+          "title": "Governor of Himachal Pradesh meets PM - PM India",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMExNcFhuUXZUWWRPZjAtX2dzQi00WGg1cWZvdXMtY0xUYXhQUXhjLVpJU3prR25RdzMyYzk2QWRyMXJsR1JKV01fSzFVUGxvYTdjRnNuZldwUGw3Ym9yd0E5VW52OFNscHF2aFg1Q0FpcS10XzdQdGdLcUNkZFR2dDM0QXp2LU9KSzZ3?o",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMExNcFhuUXZUWWRPZjAtX2dzQi00WGg1cWZvdXMtY0xUYXhQUXhjLVpJU3prR25RdzMyYzk2QWRyMXJsR1JKV01fSzFVUGxvYTdjRnNuZldwUGw3Ym9yd0E5VW52OFNscHF2aFg1Q0FpcS10XzdQdGdLcUNkZFR2dDM0QXp2LU9KSzZ3?oc=5",
+          "pubDate": "Thu, 03 Dec 2026 09:40:22 GMT",
+          "source": "Appointments & Governance",
+          "category": "Appointments",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "7e3676ace493",
+          "title": "Governor Contributes to Armed Forces Flag Day Fund - Lok Bhavan Mizoram",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPNF91c21ybjF6RFpKYkFEMFlySDZMVm5OTFhDc01VZGtSNXNBTlFzRXp0VjZfaEVtU2w1X0k4LS11TWp2NHkzb2JjMUxvaVZMbFppR1RndkJ0elFsd1VyR3E1TEU1QlE3QWl1LTVwajRxRzk2X3BiZUFaV3FkbzA3UXlUdGNiQ2pZN0Q2Uw",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPNF91c21ybjF6RFpKYkFEMFlySDZMVm5OTFhDc01VZGtSNXNBTlFzRXp0VjZfaEVtU2w1X0k4LS11TWp2NHkzb2JjMUxvaVZMbFppR1RndkJ0elFsd1VyR3E1TEU1QlE3QWl1LTVwajRxRzk2X3BiZUFaV3FkbzA3UXlUdGNiQ2pZN0Q2Uw?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 09:20:49 GMT",
+          "source": "Appointments & Governance",
+          "category": "Appointments",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "5bd699d9763e",
+          "title": "Arunachal Governor Reaffirms India-Bhutan Friendship at IMTRAT Gathering - Arunachal24",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVR4M3A1UDZtN05PN2FsSUd6Ym4yMGgxa3FxQ0RCWmJoSm1MVFNpSW9DaXpPbnMycko0eEdkd1NKU3VyV0tVdWczQXJ2REdxNDVpdEZEZThrQ2tSZGN2SkZwZ3Y2aVk5Ukt2d3M2c281cTBNQWRpV1YtQXlWRlhMRzI5RHYwRXJ2U05WME",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWVR4M3A1UDZtN05PN2FsSUd6Ym4yMGgxa3FxQ0RCWmJoSm1MVFNpSW9DaXpPbnMycko0eEdkd1NKU3VyV0tVdWczQXJ2REdxNDVpdEZEZThrQ2tSZGN2SkZwZ3Y2aVk5Ukt2d3M2c281cTBNQWRpV1YtQXlWRlhMRzI5RHYwRXJ2U05WME9PNzNPbmFna3BCMEpSSXE?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 15:23:29 GMT",
+          "source": "Appointments & Governance",
+          "category": "Appointments",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "4a88951d3205",
+          "title": "Jagdeep Dhankhar | Vice President of India, Resignation, Governor of West Bengal, & Facts - Britannica",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Xa1NXWWFMZ1RUTmhBeW8tNlBDT3JyVUVzWURzV1c4SDhyZk5UQXNaVDJCc2N0VEZ2U3k1bnZWS0l6Qks0YnN2NEJpN3c0Z1FNYkQzejFfejNWQnV2R0NOdGRhdw?oc=5\" target=\"_blank\">Jagdeep Dhankhar | Vice President",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Xa1NXWWFMZ1RUTmhBeW8tNlBDT3JyVUVzWURzV1c4SDhyZk5UQXNaVDJCc2N0VEZ2U3k1bnZWS0l6Qks0YnN2NEJpN3c0Z1FNYkQzejFfejNWQnV2R0NOdGRhdw?oc=5",
+          "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "source": "Appointments & Governance",
+          "category": "Appointments",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "611c6913a3a5",
+          "title": "Sachin Budhraja takes charge as CEO of Dabur International - Exchange4Media",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxNcUlIa0Itelp5Z000RDNsU0xoQkhKTmFCMkpxcElVZjF1UUFITFhWZ2RTdnlDS2JrbGN3V21jS05LM1R0UndQSXV3d2FsLWp6ZHdFTldZNVNWcjVLaTVHOWh2LWlzdHdPcktOVm9rU0tfZE5QU280QWV6alViRDNLQUt0WHFYS0pQX3QtNX",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcUlIa0Itelp5Z000RDNsU0xoQkhKTmFCMkpxcElVZjF1UUFITFhWZ2RTdnlDS2JrbGN3V21jS05LM1R0UndQSXV3d2FsLWp6ZHdFTldZNVNWcjVLaTVHOWh2LWlzdHdPcktOVm9rU0tfZE5QU280QWV6alViRDNLQUt0WHFYS0pQX3QtNXBaNHNrNUVxeFBOaUcyT2lYeU04aE1UdDluTy1GQjlReDRJOVNjZmlkVlkzWFlRUWhabw?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 02:30:30 GMT",
+          "source": "Appointments & Governance",
+          "category": "Appointments",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "063266d22584",
+          "title": "India, UAE Begin Joint Military Exercise Mountain Guardian 2026 - DD News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQemJWTmJlTmVvcGFISmg0T2k5NkthZTFXRHlNQ184cU1ldnk1UHJwVXQzUWVhMEhuR2RjSGROQkNnLUh0WUJFT1BiOFR0U1hmZWNlOUhLM1pYQ1d2bzhMNF9UTXhfV1c2bUpSd2JobzNVQmY3Z0hGM3VRT2xUTFZtMFhaQmlXNmRGbWxRQm",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQemJWTmJlTmVvcGFISmg0T2k5NkthZTFXRHlNQ184cU1ldnk1UHJwVXQzUWVhMEhuR2RjSGROQkNnLUh0WUJFT1BiOFR0U1hmZWNlOUhLM1pYQ1d2bzhMNF9UTXhfV1c2bUpSd2JobzNVQmY3Z0hGM3VRT2xUTFZtMFhaQmlXNmRGbWxRQmlRdk84Zw?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 09:03:14 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "f66cb5ebcd93",
+          "title": "I took India's New Vande Bharat sleeper: A review of all 3 classes - Team-BHP",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOenl6NVhrNUZoSW92WWV4a0MzMHNOUm1COFNja2ZYTk9GVk9qYmVRb1dIbk9TN09tSGlJcXdoVExVT0JMZW92b21MSkVsZ3c0UzU5V0tGU1dtYUNEcXYzT1VzWHQyX1hvb2xYcVZNcGIwT1l3QlBQWlBzcGxwSmlHdDIyZkxSSkpKdkF0Zj",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOenl6NVhrNUZoSW92WWV4a0MzMHNOUm1COFNja2ZYTk9GVk9qYmVRb1dIbk9TN09tSGlJcXdoVExVT0JMZW92b21MSkVsZ3c0UzU5V0tGU1dtYUNEcXYzT1VzWHQyX1hvb2xYcVZNcGIwT1l3QlBQWlBzcGxwSmlHdDIyZkxSSkpKdkF0ZjdERl9MdVXSAZgBQVVfeXFMTm5HNkJvN3JDWGQ4NXdXOWY4WUtLQkcwcVJwUHdVeXJlRTg2UVlxOVpuT2ZvYzlMOU5oMWdSeGpDNTZ5OW5yemp2ZVdCTnNQOEI5X1d5QVpKdW9aNjdVVFBlSVlBRlhBaFl2ZldBTDVMbGp6MjM1elp5S0N1S0JfNGppMGpsb1BzY211YmVTZHFNblRzT29nRUM?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 12:30:00 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "6ba547fde0ea",
+          "title": "Chandrayaan-4: Isro scientist demonstrates how it will pick up soil from the Moon - India Today",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSVdFcmh4OTJEWDBWaW1YMEktVlFERGtVZFhiXzIxZkVwZmhOc24yODZkOUc4MU1TUHFXMF9xendXcEttTG5PRXlMRUFFRU5HYkZTU3RYWm90aXlyYmtlbTk2ZkotOTdlNUIzbThoaTZ6dW9xTW5hYW9Jb3pHUnRhWmFEZHFYZVRyRVV6al",
+          "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQSVdFcmh4OTJEWDBWaW1YMEktVlFERGtVZFhiXzIxZkVwZmhOc24yODZkOUc4MU1TUHFXMF9xendXcEttTG5PRXlMRUFFRU5HYkZTU3RYWm90aXlyYmtlbTk2ZkotOTdlNUIzbThoaTZ6dW9xTW5hYW9Jb3pHUnRhWmFEZHFYZVRyRVV6alc4MjZ6LUlGSnV4T2tZV2hSNjRhUl9mNjVrY2Vpbm1xREozNXlYUXZZdEhwdkxOSk5XWC1vWFEwY3dEeUNaZlJkMlpDVWFFcEZFcjJsZDhvNGdMbEw5dTBpaGJFYUF5T2VBZU9QazjSAfgBQVVfeXFMUHVaSWd5Q3d0RHM2Y2RSajN3ZVZBUmZCOHdjMVpzNng3ZkFSRkoxSGxQNGczcTNOWkNUM1AtWk9FdlJ3UkZJUUNGS0s2MUozYS1TY3h5VGtkcThXTnQ4bi1tTTBVM05lMmlWUTJuNm5BSnNpNThsdWlDbEtNa0RPZU5PcGhqNkY2a19HcWdHLUE4RHFQS0J2azJaT2l2WVAxV2U5SXRQWFJRNGxmMjlDVzhlWm1BVUhyX1JGOWI2aWhOODMzV0lqQlFvMnk0NXl6MWhxel9XdlpGdERiemdtRWdmM2JWRFk2dnJxR1RYLWZ5R2I3bDdVdm4?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 08:08:49 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "66ce7715b12f",
+          "title": "ISRO Advances Cryogenic Technology Despite Foreign Restrictions - Sarkaritel.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxOSVdKNnluTzVlZUw3Uko5US03eU40cmFTNlAzNVZfVXAxT295S2FBR2JWSUFXVENyR2dEVnloX1F3SGViQnI1bFljUVozNGdRVDhIS09WelZwTEc4d0ltc3RlYnlmTC1SdVJNRWxGZ0Iyc0JZLXFLaG5waklyN1dNYm9YNC1fTnF6Zzg5dG",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSVdKNnluTzVlZUw3Uko5US03eU40cmFTNlAzNVZfVXAxT295S2FBR2JWSUFXVENyR2dEVnloX1F3SGViQnI1bFljUVozNGdRVDhIS09WelZwTEc4d0ltc3RlYnlmTC1SdVJNRWxGZ0Iyc0JZLXFLaG5waklyN1dNYm9YNC1fTnF6Zzg5dGJjbUc?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 02:19:50 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "2d1068c8330f",
+          "title": "From Gaganyaan to Chandrayaan-4: ISRO Chief V Narayanan reveals India's 7 major space missions and... - Moneycontrol.com",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcndMVlBraXl2aG9yZDlPZFhpMHZEZmhmVlRMUjFjblUxckZfWmNZTWw2ZHF3cHBIQzZoRUg1cVlISGtyWUN2WjY4RVRYNXNENk5aTS01V2kzcHhPSDFDSkxhT194eXppUDdJVFVGOThydU5ZOWJXSzRVMGdiemNQMGJuRmQydVp2Q1ktQX",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcndMVlBraXl2aG9yZDlPZFhpMHZEZmhmVlRMUjFjblUxckZfWmNZTWw2ZHF3cHBIQzZoRUg1cVlISGtyWUN2WjY4RVRYNXNENk5aTS01V2kzcHhPSDFDSkxhT194eXppUDdJVFVGOThydU5ZOWJXSzRVMGdiemNQMGJuRmQydVp2Q1ktQXQ0amFFMEFiTVpUVlh6MDI2LVp1eUJQTldDbF9VN1pDTW5tNk5wUHhnM0dVZVhOTE1FRDh4Qk80X2N6VlpIbEtCTnBjSGVycDlMWmp0YWNVY3BuR2duOUZfVmJ4bnBqWVhvZEQ2REJMQkZMVGxn0gH6AUFVX3lxTFByd0xWUGtpeXZob3JkOU9kWGkwdkRmaGZWVExSMWNuVTFyRl9aY1lNbDZkcXdwcEhDNmhFSDVxWUhIa3JZQ3ZaNjhFVFg1c0Q2TlpNLTVXaTNweE9IMUNKTGFPX3h5emlQN0lUVUY5OHJ1Tlk5YldLNFUwZ2J6Y1AwYm5GZDJ1WnZDWS1BdDRqYUUwQWJNWlRWWHowMjYtWnV5QlBOV0NsX1U3WkNNbm02TnBQeGczR1VlWE5MTUVEOHhCTzRfY3pWWkhsS0JOcGNIZXJwOUxaanRhY1VjcG5HZ245Rl9WYnhucGpZWG9kRDZEQkxCRkxUbGc?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 08:52:32 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "623b204f897b",
+          "title": "ISRO has established India as a global leader in space technology,claims Raksha Mantri Rajnath Singh - Jharkhand State News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMHVMQ1UxRlY5SXBsdkN2elpiVFA3TEdpYzhQVXVTbHViMHdoTllnbklfUjhpZGZiNEhVa3lpdzUxTVVzdXh2UHlKeElJM1p4bVUtcC11UGphQ3BGUkQxaTlMWVFDdDNDcFFwdjFVUGF3T2I3MG82OEU5azNQSGc4UEVEQXdjcDhzNFc0bF",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMHVMQ1UxRlY5SXBsdkN2elpiVFA3TEdpYzhQVXVTbHViMHdoTllnbklfUjhpZGZiNEhVa3lpdzUxTVVzdXh2UHlKeElJM1p4bVUtcC11UGphQ3BGUkQxaTlMWVFDdDNDcFFwdjFVUGF3T2I3MG82OEU5azNQSGc4UEVEQXdjcDhzNFc0bFVyOTNvRWRrQlZfOHBmNGhxTW4zZm1aLWxTX1dXd01sZXlFazduSkJaZFdvejRkS3ZBWU5GMldtdjZNTmpNbmF6VzJ2U0t4di00U0U3eDNqb0lZODJ4NWtRV295SHNnWQ?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 06:53:56 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "da0e4d1d9071",
+          "title": "Nepal-India joint military exercise Surya Kiran concludes in Rupandehi - The Himalayan Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEdsWW1NTmNRQU9vXzlNdU1NUzF1TGhLMkpDdXVobkRaNm45RHphbzJ5UzJrbVdiT282Z2tjb0xvQThvSl9nSHNCUE5qQjlVbG5hUG9lVGtJUEkyOTRHM1JvR1N0QTZEMFk1NFFPMVMxcEkzSXVLbXZ2Vk9UaVFzcVZxVnd1UlVjM29JST",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZEdsWW1NTmNRQU9vXzlNdU1NUzF1TGhLMkpDdXVobkRaNm45RHphbzJ5UzJrbVdiT282Z2tjb0xvQThvSl9nSHNCUE5qQjlVbG5hUG9lVGtJUEkyOTRHM1JvR1N0QTZEMFk1NFFPMVMxcEkzSXVLbXZ2Vk9UaVFzcVZxVnd1UlVjM29JSTNZaW4yakxfSFQ3a0xsTWZvZDhlRVFGb1N1M3VpUdIBXEFVX3lxTE1lX1JacndMNlluTkVraGlURWtuSWloZTF4amV6ZVdFU2NPSEhNc2U3YWlNdm5HWEVJUlRXd0lwS1h2TU5aaVJqbDBpeWZVSlF5c3NQVFRYcUxNWHJY?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 10:39:49 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "3a7fda8bd1b2",
+          "title": "Railways to make catering services mandatory on 39 Vande Bharat trains; all passengers to be charged - The Indian Express",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFhiNGZDNUctbHdPNUpxLV9QVXF6blhGNldDMklfelgxUVRJVDhHakVzWVZJbUFhMlBJZG9NRUw2bFFRN0RxODFjWUt4VHBudTFESlo0OFlZN2EwVDhzUGtQUDZ5a21GTGxPejNKR1BOLXRVaFBEa2lYUTBmNURXMEdHX0tNOGZsM2FNUG",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFhiNGZDNUctbHdPNUpxLV9QVXF6blhGNldDMklfelgxUVRJVDhHakVzWVZJbUFhMlBJZG9NRUw2bFFRN0RxODFjWUt4VHBudTFESlo0OFlZN2EwVDhzUGtQUDZ5a21GTGxPejNKR1BOLXRVaFBEa2lYUTBmNURXMEdHX0tNOGZsM2FNUG1CVHJvVVFsUmR0N0tyVThZOHRf0gGnAUFVX3lxTFBDVXZGSDAyLTlJUktBcmtaRDQ3VjdpcUhfTkgzQmd0YXNYNzk4cWc2RVAwUUJFb002MC15ZlR4Q0NqckZwMGc0UEZRV1M0SFJkcm5tcldtMUo4cXdVUjJ1b1RhRkdKNUdvaFlRaVdhYXBfcW5remtYWTdkdmg3WmZYNjAySVdTTTBKSWlyTUdEQ0lhOGRqb0NadjVkMWVkSU9qWE92WVYw?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 05:17:00 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "e7b8f3863a37",
+          "title": "Rajnath Singh calls DRDO cornerstone of India's self-reliant defence industrial ecosystem - Defence Watch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN182NVNGU2ktSnhxbkhURnNZMGFDT0tuNzVkdzNIMFFJSWhwQS0zZnYwMDZSWHk4WWNoVDJkdEM2aEF3WXY4cVVkWWhyNndtOGstbEJNMjdST0lQc05EOHViTmw5TXk4eVZZTk9Laklhc296Z25MazNhVk1tcFAtc3BoZ3FTWGlPWFRfck",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPN182NVNGU2ktSnhxbkhURnNZMGFDT0tuNzVkdzNIMFFJSWhwQS0zZnYwMDZSWHk4WWNoVDJkdEM2aEF3WXY4cVVkWWhyNndtOGstbEJNMjdST0lQc05EOHViTmw5TXk4eVZZTk9Laklhc296Z25MazNhVk1tcFAtc3BoZ3FTWGlPWFRfckZkd25UQlZzMkh0bE1iZFJuSHJyZ0NIVjJ5ZU9RMnJvdEhSWURoOTNXVFdhNzRSbFB0WERaR3dlWUhDTS1JZjhoamtDSlBjQnFZOXPSAeYBQVVfeXFMUFRBLWNKb3NaX0F1R3VZVzB0TFVDNkhsSy1mTWpNSmEtOHhNSGZjQ0FZcl9WS3lKUG9BcjZLMU9aWmFiY0ZsQ0RiRkQtWXZ1U05tVEh3YU9JM09CVlB2NVZRSlJDd1k2UGJXdl9sNGF2c1RhSHhmNWxQVmNuQU5mN1lIdlFCQlR6V25iakl6bjVfZXhhaTU5N3pSUjU4Q1R1eU5JR3FBaDhfd2FZWE1pb3dsMERQcHhCc3o1QjdWeXZCQzdmSFFabm9Vd0k3QkVzM0p1cy1idlZSR0pEeFVDRFphcEQxdVE?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 16:05:30 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "b8799169269a",
+          "title": "Strengthening India’s Space Sovereignty - www.pib.gov.in",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE4wRTFPZGZsb0NmUHhjSTdJeFM0RzZaSkhSRm1kaW1sRkJUUXRuU3BNUHpmUnhxeUFuMXpMZU5tcDBDN1E4bEJQWDlWbzZuSEcwUFE1bklIQkFmaUQzdG0teWVvZlBBdDN2bEVVZTljdjd6VDZKb3ln?oc=5\" target=\"_blank\">Strengt",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wRTFPZGZsb0NmUHhjSTdJeFM0RzZaSkhSRm1kaW1sRkJUUXRuU3BNUHpmUnhxeUFuMXpMZU5tcDBDN1E4bEJQWDlWbzZuSEcwUFE1bklIQkFmaUQzdG0teWVvZlBBdDN2bEVVZTljdjd6VDZKb3ln?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 22:10:10 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Schemes & Cabinet",
+          "exams": [
+            "SBI / RRB Mains",
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "490b91b9d20e",
+          "title": "India boosts indigenous missile production with 67 tech transfers and new DRDO start-up hub in Hyderabad - BusinessLine",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcEl3Mm1DRkdWMmdrQkNDckxETlZGUlZOZVFfOEZKZU9CeXVRbVY4RWdsVjlfMlVmRkRuZEljUzlHTElpbjlYR3BOQ25ySFBPR084dkVwTTJwVjNqR0wyWDhIWXFJYTlkV25vZUF4SXpaYkFhR1hXY2E3R1ktaUNfTi1ZU3hteTlWOFQwbl",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcEl3Mm1DRkdWMmdrQkNDckxETlZGUlZOZVFfOEZKZU9CeXVRbVY4RWdsVjlfMlVmRkRuZEljUzlHTElpbjlYR3BOQ25ySFBPR084dkVwTTJwVjNqR0wyWDhIWXFJYTlkV25vZUF4SXpaYkFhR1hXY2E3R1ktaUNfTi1ZU3hteTlWOFQwblBCNHB4Q3pLdlN5X211TnI1c0Q3Q3pFcXFEMTUxS3YzRlpuaEdMRkVjb1BWOVZoeUR0ZzEtN2wyMzJpbWRmR2ZnckJ2ZEtCbF8xdk41SmJPUnJkNWxUYlJkaU9HcmVEN2lEVjl2cEN2UG5LWVRYczM2c3PSAYYCQVVfeXFMUFFjeXRvaVA1OW1Ia242QldoN20zMkVFRW9jTzkzdHVtLURjeFFTOXUyWkNwb1M2a0FSQkMyc0l5Y0ZoY3dUSDVOT0J2LVZNTEMzQmNwc01Xb3NlbGVPRS1lUnBwbXlpTk91NEtBSnJCZ1ZTM09mVFVOUjNNcE5lQkViLTdaUldxb2NuY3RYQXNZb0cyR3NoOGpsQlB6QXZRNlZ1cEtObEE5cWNHY2ZBbWtlbEF6T2V4MFk1d181YW9nTU1TMkw3b1pBRDNIR2tJLVFxaVZuNEN3QnNPOGd6WV9rTE1aVHdCZ0NnQ1l6eEZoazFLcUFPUEM0aW9icXRKRHljV2lvdw?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 15:00:51 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "842557c14af6",
+          "title": "Advancements in materials and manufacturing sector key to upcoming ISRO missions, India’s growth: experts - The Hindu",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxNajQ2bjNTV1ZMVlA1WlNMX0lSSE40QnFLZGpjZ0xQX1VFYnBEd2RObEtsRmljRE1CTmRWam5jZDZrdmpaTURYcXRmY2FTT0hZMjZWbmZ2VDNhczNkTWNacHRha1lBanlnLVN4V3VvMnk4RVdtbkhVSjJqUnVyc2VLblNKZ2ZrSWNUU3ZSSH",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNajQ2bjNTV1ZMVlA1WlNMX0lSSE40QnFLZGpjZ0xQX1VFYnBEd2RObEtsRmljRE1CTmRWam5jZDZrdmpaTURYcXRmY2FTT0hZMjZWbmZ2VDNhczNkTWNacHRha1lBanlnLVN4V3VvMnk4RVdtbkhVSjJqUnVyc2VLblNKZ2ZrSWNUU3ZSSHducEZmTFJvVFg1QWlvVFc0eno5YzdqMTlFazM5VUJRY1N5MGVSM0RDQzZhYm5uNFRHVGV2TV9ZRjZsRUxYMXdXWjZJYlE2ZjhYNFZ3bVB0WExXNDU4TlBzVDFqamZLcFZqRVQ1c3hEN1I00gH-AUFVX3lxTFBibDFZRlZiR09fbGRmTjB3MG5pZVhvSjFqSml2SkQ2blRwMUljc2JKdE05MG9xeC1jSzRlU0RPNGgyZno0dU5Iazc2MnJrdDQydGtDYkh5VmxUSDV6NGJHRExGNnI1bnRQaGR2VEt4aHg3ODE3Nl9faVdMSTQxcWF4bHZHS3puYWxjcFZFOE1nZGdoejQ2bE9ZaThvdEFSVjcyZDRNNFJ4NUtFbVRJNVlMMkR4aE14SEYtU2hOMFFGeVRwbzA5RlluUGFzZlJiNmNsLVRMdEdWZUFtX0lwWVU2NUV1ZXJOMWQ2Mk1nWHQ1ZC00MEZOWG9kcmhrc1d3?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 09:49:54 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "7fda9df6fe10",
+          "title": "Bengaluru passengers on 6 Vande Bharat routes may soon have to pay for onboard meals whether they want th - The Times of India",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwNBVV95cUxNN1pVMDdyMWtwQ0hTYk9od0lMeWUwVFZkVkVuNXpRUWdfQ19GaF91TzhhSHAydTlfQjNjUGRwN0JnLWpaLW9TUnFVNTNJVTktbGNYRkNTbzdPc29jQ05MZ1hMb2pJdUpyLVN1U3lhVWFDMHlTVUFDdS10RW5Ub1UwS093Y3gwRW9YdDdNQX",
+          "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNN1pVMDdyMWtwQ0hTYk9od0lMeWUwVFZkVkVuNXpRUWdfQ19GaF91TzhhSHAydTlfQjNjUGRwN0JnLWpaLW9TUnFVNTNJVTktbGNYRkNTbzdPc29jQ05MZ1hMb2pJdUpyLVN1U3lhVWFDMHlTVUFDdS10RW5Ub1UwS093Y3gwRW9YdDdNQXBFY1FnS0xUS3ZJWDA3Szd5R3I0X1hyRWd0TmdfYUI0dnFtcHVmN2puYVE1ZlVNTmlLMjZGRVd3em1pRUw4TlZZeDF4TmVOVmwyMzFOTS1EOG91NllLU1dvV3NrUk1Ud2h3NFc2YWl6M0RyNVFWWTVkcVhQcHFLR3F6LUpfYTJLUUx5c1RmeU1xeDU2VnFidU9Ic1duT3k3d3kyelVQZXdBWWdOWXlKa1FjUVdIX2MwTE5vVFYyU2lqeGpfSmQzRDBaM3o3SXlJNEx2N2tUX0tRRVFvbVFxemJpTXhjemVLY0pfYlFIeHBxZWhKMXlHYklvUDhzZTBPRm5yNnlsNURNNjd0clZBT0xRTTBPX0HSAaADQVVfeXFMTTNWQlhPMU93N1pXTm94VzljdE8wdkpqX2YwMDB3UlNsR2VidGpsZXhNcGEzODh2V2ZJMlJPb3NzT1F3R2hCdDdQQkRwTzdmZlZrWFBzc3JYZ1ozb01ZZzI1bmJqN0pRY1c2V0JqZlpxWDF3bHBsaFJXYjd3MkZHbk1wbmtmOXQzSE1OM3hRWlJJQ1R3dGZuaWdNNWM1RjRHU0x6Vk84Wi14M2xtYVJ6enFKZUxnMmNrejZKSDdEWnJ5dng4Z3gzVHZ4MjF5NkRmUXVjQnl5TGhuMXp4X0s4QzNJek5DNEFiX2tKNDlkbUZPZ3NkbmZOUzRLZ2xfWmNfa3lib1MtR204WTBkX0hLRW8tc0hfVTBhQkxwSlNYU2d1ZjluVmZFWEtlWEMxMXZKenhTaXB3YjU5cEMwazJpcW43YVVLSGw2ZzZ0d3A0WjAweFBwT25YcmZRcjVtYzRhQWlheFpMNmZqX2FyNnJUbGZDYVdfUFp2VHZ2NUVGVERjRHNLLUJjVVBlcTdaTGh3bU1EUVd3RjYyWkQ1cmN0bDg?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 04:04:00 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "d35c0818989b",
+          "title": "Jitendra Singh Lauds ISRO as India’s Indigenous Navigation System Becomes Fully Operational - Open Magazine",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZTlEZW9fUkZmTE16TjJIUzktSlVoOTdrZ09EZVVxV0c4OG1JRWxlRlB2X0E0UlFDd3BlY0wtMkNDS2hVYjNXWFJfOXZ6QjE0NjNJcEppR2NEczg4LXFDWHVpTDRfSkx1MWtsU2dVZ0ZIbFJVaVo0SUtyVXhaWjI0QjlXb1pTVko4WTNwaW",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZTlEZW9fUkZmTE16TjJIUzktSlVoOTdrZ09EZVVxV0c4OG1JRWxlRlB2X0E0UlFDd3BlY0wtMkNDS2hVYjNXWFJfOXZ6QjE0NjNJcEppR2NEczg4LXFDWHVpTDRfSkx1MWtsU2dVZ0ZIbFJVaVo0SUtyVXhaWjI0QjlXb1pTVko4WTNwaWVOa2hEMDhINWtOd2xYTlk0aHZlcVJfN3hJRGg0ZnRZYjVvQXNfSERVQ0lfZGNmVkhtMEpoZw?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 09:51:14 GMT",
+          "source": "Railways, ISRO & Defence",
+          "category": "Railways, Defence & Space",
+          "exams": [
+            "RRB NTPC / SM",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "2eb6a9f06477",
+          "title": "BRICS New Delhi Declaration: Building for Resilience, Innovation, Cooperation and Sustainability (September 12, 2026) - Ministry of External Affairs",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY2t2WlM5NzVJaVU0OW9sTDMzeUNBeUVDbHFUaExvZkRjRHlkQ3ZBaTd6a196cXNwZ2xNaXpOa3BJSmpHZjhKSU0yaVRpUTVpbEp0UGczR19YWVFEUHV6X2xRYnJ3RlRtcEpGT1M4SXRHU1BZcDVDTTlqWllSYVhkS2oyRFRYMGU2SndfY3",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNY2t2WlM5NzVJaVU0OW9sTDMzeUNBeUVDbHFUaExvZkRjRHlkQ3ZBaTd6a196cXNwZ2xNaXpOa3BJSmpHZjhKSU0yaVRpUTVpbEp0UGczR19YWVFEUHV6X2xRYnJ3RlRtcEpGT1M4SXRHU1BZcDVDTTlqWllSYVhkS2oyRFRYMGU2SndfY3Y2SWFIenF2R0lldVluYUpzX24xT1VvWDhlXzNYR2xOWmFjZVJ4cHQ4WHZsWnJyVW1heUx2Sy1hZ1ctRFZmN3V2LWpWR2hHZHVzc1FOaEpiTGpBNm5WUTZLbG0yR2dxWWJjUUZ3cmxiSTI4?oc=5",
+          "pubDate": "Sat, 12 Sep 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "1232633516bc",
+          "title": "COP31: New draft deal aims to avert collapse of talks at climate summit - BBC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE03c3R4cVlyV1I0cnJJdVFYbFk4VjlEOHZIRTE4NDNRM2tvNUxwY0EwbUQxZ1NlQl9KNVJZTkhJSHV0d1gxQ0hNTE9yRXRLd0l0NWtYM2k5NnZ0V0E?oc=5\" target=\"_blank\">COP31: New draft deal aims to avert collapse",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03c3R4cVlyV1I0cnJJdVFYbFk4VjlEOHZIRTE4NDNRM2tvNUxwY0EwbUQxZ1NlQl9KNVJZTkhJSHV0d1gxQ0hNTE9yRXRLd0l0NWtYM2k5NnZ0V0E?oc=5",
+          "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "c2089713e599",
+          "title": "Sixth Committee Continues Discussions on Future Treaty Development - UN Meetings Coverage and Press Releases",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZTkRVTDdHdDNvZHhSZ1Q3cHBwY3YtckM0dE1MbnBibEw5THd6NVVNMVo3UWFjYnpZQ3p6aGZQMmFDWEk4WWwyMjBSVTBzLXMtb3RidnJ4TQ?oc=5\" target=\"_blank\">Sixth Committee Continues Discussions on Future T",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1ZTkRVTDdHdDNvZHhSZ1Q3cHBwY3YtckM0dE1MbnBibEw5THd6NVVNMVo3UWFjYnpZQ3p6aGZQMmFDWEk4WWwyMjBSVTBzLXMtb3RidnJ4TQ?oc=5",
+          "pubDate": "Tue, 13 Oct 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "22426499ac2c",
+          "title": "BRICS Summit 2026: The Legal Status of the New Delhi Declaration - Diplomacy and Law",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxNWnBidl9zRzdFOHlLdlR4c2RnMTJ5cmpSMEZxMFZPQmlRejI3XzEwb0NkU0NOOF9xS2JTVUZ4Wlc1ZlFpWDBPZ2RISVRkWnltbDRZdHJDN211c3E0RlZVeVMxLW5VV0R2U1RjM1R1LTZJVUVJLVEzdFlTQk9sajlZQWNpTTJnNERLZ3VrbC",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWnBidl9zRzdFOHlLdlR4c2RnMTJ5cmpSMEZxMFZPQmlRejI3XzEwb0NkU0NOOF9xS2JTVUZ4Wlc1ZlFpWDBPZ2RISVRkWnltbDRZdHJDN211c3E0RlZVeVMxLW5VV0R2U1RjM1R1LTZJVUVJLVEzdFlTQk9sajlZQWNpTTJnNERLZ3VrbC1KdHBXX2xXMExuQm9yc1NuTlBoSWc?oc=5",
+          "pubDate": "Sat, 12 Sep 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "da5dfdec7967",
+          "title": "U.N. COP31 climate conference ends with no agreement after fossil fuel debate reaches standstill - CBS News",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY2NhWkVFZUU2cm9GYmNieUJNaGVfZDZDejFhcVV4aklWWFJZX1V1WW53bDFyRGtQWURMUjJoMHk4XzZnTnpUY2tGeTNSN2xuY2NCU0lYVFNXMGhoVlVfOGpiLWRWU0NZV3RlclZIZG9tRXVlR1hMQUJHbU5HQ3RIR3Z6T184ejBLMjBQaT",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY2NhWkVFZUU2cm9GYmNieUJNaGVfZDZDejFhcVV4aklWWFJZX1V1WW53bDFyRGtQWURMUjJoMHk4XzZnTnpUY2tGeTNSN2xuY2NCU0lYVFNXMGhoVlVfOGpiLWRWU0NZV3RlclZIZG9tRXVlR1hMQUJHbU5HQ3RIR3Z6T184ejBLMjBQaTFHZWtkV1VhdGo4alZxTzN0OXJzd2ppRnR5LW0?oc=5",
+          "pubDate": "Sun, 22 Nov 2026 08:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "65f6114aee54",
+          "title": "Open letter to leaders of G7, G20, BRICS and all nations on finalizing the WHO Pandemic Agreement’s Pathogen Access and Benefit Sharing annex - World Health Organization (WHO)",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAJBVV95cUxPdklJU3dQdHdReEhiemxCbUFLUHdTNHZwMjNpajFxVkJEZkpfQXdNVkxWZG9DNnl4VnZmcTNKamhuRTdJWFhOa0szb3lka3h5M3NwTTk2dDJVQ21QR3V4M29oM0M3d3RVQW1VdGlHSTdJSFNuX0VBOHB3TENNQjJnZjNvR2xLMWt3bDNyaV",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdklJU3dQdHdReEhiemxCbUFLUHdTNHZwMjNpajFxVkJEZkpfQXdNVkxWZG9DNnl4VnZmcTNKamhuRTdJWFhOa0szb3lka3h5M3NwTTk2dDJVQ21QR3V4M29oM0M3d3RVQW1VdGlHSTdJSFNuX0VBOHB3TENNQjJnZjNvR2xLMWt3bDNyaVhfdnQ0QnFvaFRxZlU1dTVpV0ZpX0xuY0xleTR6dmpqUUNiSlEwOVN4QnFHejY2UmNndjN2c3l6ZTdUTFJLeUk0SUc2VGlEcVlJZ3lhNUxLQURJUGVmME9PbjZVajdpTXVmY0ptZ3hwNHhSSXN2MmVHYk4wN091T0VWX1M5VGlK?oc=5",
+          "pubDate": "Mon, 15 Jun 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "67212a83d1e0",
+          "title": "UN climate summit may have ended in failure, but momentum for fossil fuel deal is growing - CBC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOd3VIc0VvdGFfYjV2aDlLcC11UHpEWmQtRm5ESFR6a2d4UjF1VXVuTGQwSkxnckJsbUN6WkprcEJRY3h0XzVLRWJfQUxBNDV6VUFrM1R2dzEwNXM4clFnYkhseDRqQ2FEMkU4bUNBeHBma1RXZkxoakk0T0tCcUR2ZERn?oc=5\" target=",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOd3VIc0VvdGFfYjV2aDlLcC11UHpEWmQtRm5ESFR6a2d4UjF1VXVuTGQwSkxnckJsbUN6WkprcEJRY3h0XzVLRWJfQUxBNDV6VUFrM1R2dzEwNXM4clFnYkhseDRqQ2FEMkU4bUNBeHBma1RXZkxoakk0T0tCcUR2ZERn?oc=5",
+          "pubDate": "Thu, 26 Nov 2026 08:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "632893739960",
+          "title": "US and Iran presidents sign ceasefire agreement, but Trump says he could still resume attacks - Reuters",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSklNM1g3ZG9QYmFoMkJRS3o2T2ZRMTJ1azE5eG1YLU5TUXdEY1F5TkFBU01GMUt1UUstcHRrekJsOHBmRURqd2NTMVpzVVFoQlRPWHNvUVVQLU5ZRkJsNzZKNURTd01PQ1pubzFrR0UzdlMzbXU2RXBwLU9fT25GSU80UkRVcUlpWE9MOG",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSklNM1g3ZG9QYmFoMkJRS3o2T2ZRMTJ1azE5eG1YLU5TUXdEY1F5TkFBU01GMUt1UUstcHRrekJsOHBmRURqd2NTMVpzVVFoQlRPWHNvUVVQLU5ZRkJsNzZKNURTd01PQ1pubzFrR0UzdlMzbXU2RXBwLU9fT25GSU80UkRVcUlpWE9MOGhxYW4yS1lIbDJ3UkR5anJudnZPcDhhOHhqN3JxcWM?oc=5",
+          "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "24b97d803d7c",
+          "title": "U.S. Details Agreement With Iran as Trump Departs G7 Summit - The New York Times",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE5wek1IbU80SWtyM2x4NjRsNzVoV3FoYU4zOGJ6SnhGNl9FWWthdFZic2ktMllxcWVPUVQ4c2hvd05yOUsxdl8tR2tmMXhQRVBPNFIzdzZjUlJtelRYckozcXlkbnFNMUtNejJoeVQ4OTNIWmRVUGh3?oc=5\" target=\"_blank\">U.S. De",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5wek1IbU80SWtyM2x4NjRsNzVoV3FoYU4zOGJ6SnhGNl9FWWthdFZic2ktMllxcWVPUVQ4c2hvd05yOUsxdl8tR2tmMXhQRVBPNFIzdzZjUlJtelRYckozcXlkbnFNMUtNejJoeVQ4OTNIWmRVUGh3?oc=5",
+          "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "1d2e6876ea54",
+          "title": "‘Finish Pandemic Agreement,’ Tedros And Lula Urge Ahead Of G7 - Health Policy Watch",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0E1QnFfZHZMamZ3bkNwSVFrQnhKNU9xT0JzZmVYR0E4M1VOZ0JkT3o4YzgxaDFCcEsyeWRhTXVNc0d4enlqX2lxLTlpcERiTWRSSHp2ZkI2YzRiOW5MZ3p2di14a1FORTkySDl1SUpXY2JWaVBkS00tMTdqc0JPRnFwdnhHS29PckhSNW",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS0E1QnFfZHZMamZ3bkNwSVFrQnhKNU9xT0JzZmVYR0E4M1VOZ0JkT3o4YzgxaDFCcEsyeWRhTXVNc0d4enlqX2lxLTlpcERiTWRSSHp2ZkI2YzRiOW5MZ3p2di14a1FORTkySDl1SUpXY2JWaVBkS00tMTdqc0JPRnFwdnhHS29PckhSNWhPWjZ4eWQ4b1E?oc=5",
+          "pubDate": "Mon, 15 Jun 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "23121b1fb095",
+          "title": "Trump signs preliminary agreement with Iran, after releasing details - NPR",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE51bDYzMjVZdmdabkpPSUZwSThUYmw1UnlBRlR3MTNRcHNfNEtUbS1kRzlDWldiSE9STkNUdDFWX2FOYzB1LWlxLWg1TlBfQTNZS3ZNSzRaUDd1V1VXeFRhOFpIQmsyRlg3MXRnTDY5ZlpKVkpCbVZJ?oc=5\" target=\"_blank\">Trump s",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51bDYzMjVZdmdabkpPSUZwSThUYmw1UnlBRlR3MTNRcHNfNEtUbS1kRzlDWldiSE9STkNUdDFWX2FOYzB1LWlxLWg1TlBfQTNZS3ZNSzRaUDd1V1VXeFRhOFpIQmsyRlg3MXRnTDY5ZlpKVkpCbVZJ?oc=5",
+          "pubDate": "Wed, 17 Jun 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "069762b4a173",
+          "title": "Trump signs US-Iran agreement amid G7 Summit trip - CNN",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQS016S0paWTczaEl6SndWQ0F5NExPOC1HbndNZTRpU09fSDE4V1prTE1SNmxkMm1La21sOFFSMXFtLTJvb0toNzFGNVRDcUg4bkhhek9Rd1gxZ2dnMTlteGpLNGViYURtT01BOXFRdDNvSDc3V1g1Yk5ETkk3UDR3X3doV0hJZVNuTTRNTE",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS016S0paWTczaEl6SndWQ0F5NExPOC1HbndNZTRpU09fSDE4V1prTE1SNmxkMm1La21sOFFSMXFtLTJvb0toNzFGNVRDcUg4bkhhek9Rd1gxZ2dnMTlteGpLNGViYURtT01BOXFRdDNvSDc3V1g1Yk5ETkk3UDR3X3doV0hJZVNuTTRNTEx0ZHkta1FBQnhIX3JjYzZqSWd2dnJxeg?oc=5",
+          "pubDate": "Fri, 19 Jun 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "169991aafffe",
+          "title": "Moment Trump signs US-Iran agreement at Palace of Versailles - BBC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDcE1lUnkxZXJvdGlURnFCcTVTaXN6dUNlTi0tdk5wN05jZVJoUFgxOFphZWRyc0VVZEcwNGlpOWFBTTdMWjlmQjVrWWU5Q1luTTVmc1ZDUQ?oc=5\" target=\"_blank\">Moment Trump signs US-Iran agreement at Palace of",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDcE1lUnkxZXJvdGlURnFCcTVTaXN6dUNlTi0tdk5wN05jZVJoUFgxOFphZWRyc0VVZEcwNGlpOWFBTTdMWjlmQjVrWWU5Q1luTTVmc1ZDUQ?oc=5",
+          "pubDate": "Thu, 18 Jun 2026 07:00:00 GMT",
+          "source": "World Summits & Global Orgs",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "7e03fd6125fb",
+          "title": "India likely to host women’s World chess championship: CEO of FIDE Enterprises Emil Sutovsky - The Hindu",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUtkOERoUzh4QlZOc1ItZGlFYnFzVEhHV1ZZUDBqZWo5LWcwMVhKZEVoVmlGa0dsbXotTFJ1Ul9lSWN2MFlCMGpUS0l6dXRaSm1oNEtIbUI2aVZnaU1UcWxGX2FxTjNNNTMzMHdxVDlLTGVxMU9QQnhMMzVDM05sN3N3Q3RkVENzX3lKXz",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYUtkOERoUzh4QlZOc1ItZGlFYnFzVEhHV1ZZUDBqZWo5LWcwMVhKZEVoVmlGa0dsbXotTFJ1Ul9lSWN2MFlCMGpUS0l6dXRaSm1oNEtIbUI2aVZnaU1UcWxGX2FxTjNNNTMzMHdxVDlLTGVxMU9QQnhMMzVDM05sN3N3Q3RkVENzX3lKXzFoeThFY0ZaXzV2Zld4aWl1Sm0zeEtCU09kMW5KRklORFBieVdrb0ozOTlSRkthYjhpblhsR0hfYmJfX1FHQ3RQUXFvdXlXbDNFTkTSAd8BQVVfeXFMTzdmenlJTHIxc0ViVGFZQUFRd3ZQTDdkOXhRbnZJeTdTVV9kR1BGZ2l4S1dhUDFWamVId2c3cUhfMTZ5aTUwQlhJY29EcjctRGItUGxSN19Va1J1SUhqOU5pYlZadnA2Q0ppbkp0bjBYek44UEtzSTlmTGJiNTYyOXZ3QzBOaXl0cm94Smd5UlNXZWpyWDRuNFlySUhJX01TbXpIY3Jwel9LYzRWMXpsYW1aVnZCS0hFWUxuc1ZMQ2FoVXJEeFNOLWx3M2FGSnpzSngxWmlmVU1RckFIWUpwWQ?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 01:33:00 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "d929d12b201c",
+          "title": "Brown banana, curry masala: Spanish commentators' racist digs at Gukesh shock chess world - India Today",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnJreWRsQW14NUdYQ09CcE1MVkI3RDB5R1BxbkJkejJQa0RKR1BnRlNpSzZjcHRjNGNFTlhlQzNLbEdvMGo3VEJTeFVEd1l4YWItQ1B4Sk45eV9BTlJpcktJSWlwQkhTZjlPa0hpUlhYdUJEanU4aGJsLUpjeWR3Nm9lUmhfMlg3UWZvRl",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTnJreWRsQW14NUdYQ09CcE1MVkI3RDB5R1BxbkJkejJQa0RKR1BnRlNpSzZjcHRjNGNFTlhlQzNLbEdvMGo3VEJTeFVEd1l4YWItQ1B4Sk45eV9BTlJpcktJSWlwQkhTZjlPa0hpUlhYdUJEanU4aGJsLUpjeWR3Nm9lUmhfMlg3UWZvRlZzak9mZlJLY192RDdGd05YNzhFMzJRY2laRDlDMS1qOGhQTDdINnRXYkg3VUNYNmJPVkV0SkVEU1VZ0gHMAUFVX3lxTE9LOGFOaXdkRFpTdnNwZFk0MW1TaWdON0FPVFJBYW5YYURaTzNCa0NSY2ZhdGU4U2JySTFMemtjTE50bk5MQkZmekc2LVZTZlQ2U2dNRFl4OXdCZnpjVkVTajU3RzJUT0hZR3NKVnRfMjVncWZ3cXlFWXhsUHNWRGN6dXBGdGhmbV9EZk1GZGQ5NExHbUhvZ2pFTEhHRnRhWjdxX1dJMzUtektpQ2V0N0YtOWs5cThyY1hGYWtveXduMUJIekpsbGY5UGhVSw?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 05:06:01 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "03aa4a11bb0c",
+          "title": "India carry Lord's confidence into Gqeberha Test - ICC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEF4Tm5pYlEzZTFPeUlRVGEtLS1BWDJUN0RxV3pKWnVkMUJ5NnpUbGpWM2VhVWlvZEE3ZUdRU1RSR2ViRjRxZEVIUE10TTl0MmN5NVgxclpPVk9lc1RmVVg4WTBDak1LVThXYW9wUzJxaHdKZl9TVnFkSFdrUmtKR3VrRmcyNWJz?oc=5\"",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVEF4Tm5pYlEzZTFPeUlRVGEtLS1BWDJUN0RxV3pKWnVkMUJ5NnpUbGpWM2VhVWlvZEE3ZUdRU1RSR2ViRjRxZEVIUE10TTl0MmN5NVgxclpPVk9lc1RmVVg4WTBDak1LVThXYW9wUzJxaHdKZl9TVnFkSFdrUmtKR3VrRmcyNWJz?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 14:14:30 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "d74a8cb521cb",
+          "title": "Injury rules India spinner out of ODIs against South Africa - ICC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVlROTRqYmlGakpDMU1EYUhSQUhCSlVhRDhEVzdkMWhMOFBEY0l3bENHUWNBYmFKZ1plTUJxOVJLSzRlNUEwYzVXTUROU0ZZQm9mRjdkdXE0YlU2a0NzNEw3ZS0wcktfcGR5VE12dzR5aEZlREYzV29kWTBjSjFFQU1tbGlHc2FhQlJ1SH",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQVlROTRqYmlGakpDMU1EYUhSQUhCSlVhRDhEVzdkMWhMOFBEY0l3bENHUWNBYmFKZ1plTUJxOVJLSzRlNUEwYzVXTUROU0ZZQm9mRjdkdXE0YlU2a0NzNEw3ZS0wcktfcGR5VE12dzR5aEZlREYzV29kWTBjSjFFQU1tbGlHc2FhQlJ1SHowbGZ1X1BZV0xlM2MxbnAyUWpUbXJ6cjNuTmVXWlBXeXJGaE9VRWVlblZQY1hhODEwS2Y1bVF4VUNv?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 04:14:19 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "a89f19bfca39",
+          "title": "India announce white-ball squads for Sri Lanka series - ICC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2s1NEpDMHZibEM2NFVjcV9EY1o3TDFhX3kwZmZJbWhDWk85b2RoX2hQbzVrSUhyZ3IzbkxsVkRYWjZVWXR6SFlDd2R4SVZ3dzJtQkpDUi1BRFlhZ0pmc2NmWUduREk3MTg1QmZJLTNkWDVLUzJmM0Rpbm9aSkozLUhLei1EMGh3U1EzcX",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNc2s1NEpDMHZibEM2NFVjcV9EY1o3TDFhX3kwZmZJbWhDWk85b2RoX2hQbzVrSUhyZ3IzbkxsVkRYWjZVWXR6SFlDd2R4SVZ3dzJtQkpDUi1BRFlhZ0pmc2NmWUduREk3MTg1QmZJLTNkWDVLUzJmM0Rpbm9aSkozLUhLei1EMGh3U1EzcXBlSQ?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 14:54:02 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "83631d47dec3",
+          "title": "Wolvaardt ready to fire in India home Test - ICC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnhWT2h4OGQ0clVqaXlydmU1dlFFSmM5Mnh0eVBtbTBWUFBQMDMya2p1Nm5OakdyVU1NYzdZZHRTWGY5SDEzNEk4a1o0aEZiRTlXXzhJZlNieXdkdGVpc19SSU5BQUdtZF9Zb1dlMGYtZ0Q2bS1vUndLamJPR2ZHSg?oc=5\" target=\"_",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQnhWT2h4OGQ0clVqaXlydmU1dlFFSmM5Mnh0eVBtbTBWUFBQMDMya2p1Nm5OakdyVU1NYzdZZHRTWGY5SDEzNEk4a1o0aEZiRTlXXzhJZlNieXdkdGVpc19SSU5BQUdtZF9Zb1dlMGYtZ0Q2bS1vUndLamJPR2ZHSg?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 08:16:48 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "26939e5df941",
+          "title": "INDW vs ENGW, 11th Match, ICC Womens T20 World Cup Warm-up Matches 2026 - Commentary - Cricbuzz",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFp4OEYtNHFLUkYtWExSSmJhclhXOW0wSzlYaG13TVhpaDloNjhpOXZtR01sVHFhdVdqRnYzRUNJcUg2NV9jMUp0eTVQTDdvZ2R2UkNHNDBwWnJ4VnZWNllJNHJqcUVDNGZMRmtBVXEwRVFKYzNmQ2hqbHhJU0FIUHRmZWFPU0lPQlRmWG",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdFp4OEYtNHFLUkYtWExSSmJhclhXOW0wSzlYaG13TVhpaDloNjhpOXZtR01sVHFhdVdqRnYzRUNJcUg2NV9jMUp0eTVQTDdvZ2R2UkNHNDBwWnJ4VnZWNllJNHJqcUVDNGZMRmtBVXEwRVFKYzNmQ2hqbHhJU0FIUHRmZWFPU0lPQlRmWGRlcURKWGNwLXpKTFRIUTB6RjNBQVQxSmFLOVM4OG53dnFpaUtzY3JRbXk1dXhYa3NB?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 07:18:59 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "ca2c92bacc67",
+          "title": "Australia confirm XI for opening Test against New Zealand - ICC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNZzZMZHJFZlJVcXg1UmdiRVVSZVNNcENCMzNvWFphVFZva0VTdGFDMFc2T2FFZEJud3hEV1JnODg2dE9rSjhWOGo3VnRwZ3h3WlBiNDViWEtOTzZGZHFOTG9kZ2labGhVeEZtaEJwRnVCWkFxR2c0QUp1WUg3SmhoNDV3b084ZEVOUWhHc3",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNZzZMZHJFZlJVcXg1UmdiRVVSZVNNcENCMzNvWFphVFZva0VTdGFDMFc2T2FFZEJud3hEV1JnODg2dE9rSjhWOGo3VnRwZ3h3WlBiNDViWEtOTzZGZHFOTG9kZ2labGhVeEZtaEJwRnVCWkFxR2c0QUp1WUg3SmhoNDV3b084ZEVOUWhHc3VDSnNqUjVwOW02UWRfbWMycWJfeHpvUlIxNnNRRXhaY3I2V2dFTXRSZVoxQjk3Q3lBV2I1aUdQWUE?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 09:26:47 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "d892db77441a",
+          "title": "Praful Patel confident of India hosting 2036 Olympics under PM Modi's ‘Viksit Bharat 2047’ Vision - Tripura Chronicle",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb01pVDhENUNnaklxR1VrdXh5NHFrR0djZkd1dks3V2FXOWVZWkFCWTRCX2NFMHNFa2N4dHEzN2p1QnFIRlY4XzhjZEplTVB2YzIxZUFuVFR6bXN2LWZNcTBjQWpKZERCd3BkeEhaYWZENXdXX1dhMTFmdmUzS0FSSFFmNjh1d2VGVmpsSj",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOb01pVDhENUNnaklxR1VrdXh5NHFrR0djZkd1dks3V2FXOWVZWkFCWTRCX2NFMHNFa2N4dHEzN2p1QnFIRlY4XzhjZEplTVB2YzIxZUFuVFR6bXN2LWZNcTBjQWpKZERCd3BkeEhaYWZENXdXX1dhMTFmdmUzS0FSSFFmNjh1d2VGVmpsSjZleFZsZ1lFUnVXS0dHVTVxaE9UNEFMbzI3d1Z0RllyNnphSVRMUW05RGZhaGxucG5FV1dNVXRJbkYxY3VMQ01IZThf?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 11:27:26 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "67815bcc849d",
+          "title": "Sri Lanka name white-ball squads for India tour - ICC",
+          "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPMExjdm92d3doMWNkZWp3U2xUY3V2UWV6YTlRelg1QmluQUJnRTgzYlRVYng1Z09OUW9haGFJUDBRdWdEa0FDOUIyNjE1V2lVLVBNcEEzNGNLVFoyQkdTRDMta2lIUzlvV1hPX05rVlU1bmtmT2E0VGdjNVBwaVBFakNUa2ZBSTA?oc=5\" ",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMExjdm92d3doMWNkZWp3U2xUY3V2UWV6YTlRelg1QmluQUJnRTgzYlRVYng1Z09OUW9haGFJUDBRdWdEa0FDOUIyNjE1V2lVLVBNcEEzNGNLVFoyQkdTRDMta2lIUzlvV1hPX05rVlU1bmtmT2E0VGdjNVBwaVBFakNUa2ZBSTA?oc=5",
+          "pubDate": "Thu, 03 Dec 2026 10:37:30 GMT",
+          "source": "Awards, Sports & Indices",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "7b9a8065ee05",
+          "title": "World News in Brief: Heavy rains in Gaza, hunger worsens in Yemen, drone attacks in Sudan",
+          "summary": "Heavy rains that began last week continued to batter Gaza over the weekend, causing flooding, further displacement and rising humanitarian needs, the UN Office for the Coordination of Humanitarian Affairs (OCHA) said on Monday.",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168951",
+          "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "55c8e57f1499",
+          "title": "General Assembly reaffirms support for UNRWA and warns against dismantling agency",
+          "summary": "The UN General Assembly on Monday adopted a resolution reaffirming its support for the UN agency for Palestine refugees (UNRWA), demanding that Israel lift restrictions on its operations and urging Member States to address its critical fund",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168950",
+          "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "9ecad8f3fd3c",
+          "title": "DR Congo: UN Commission calls for urgent action to protect civilians amid renewed violence",
+          "summary": "Warring parties in the eastern Democratic Republic of the Congo (DRC) must take immediate action to protect civilians amid renewed fighting in North and South Kivu, investigators mandated by the UN Human Rights Council said on Monday.",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168945",
+          "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "7c66f00ed598",
+          "title": "Humanitarians seek $37 billion for aid operations in 2027",
+          "summary": "The United Nations and partners launched a $37 billion appeal on Monday to deliver humanitarian assistance to 148 million people across 41 countries next year as conflicts, disasters and disease outbreaks continue to drive up needs.",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168943",
+          "pubDate": "Mon, 07 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "e73eddd0550e",
+          "title": "When harmony crosses borders",
+          "summary": "In a dimly lit recording studio in Delhi, India, Grammy winner Ricky Kej, Saudi star Aseel Omran and refugee youth from Afghanistan and Myanmar came together to celebrate hope, solidarity, shared humanity and a song.",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168942",
+          "pubDate": "Sun, 06 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "Awards, Sports & Indices",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "13bbd93971f5",
+          "title": "World News in Brief: Violence returns to DR Congo, Russian attacks in Ukraine, Soil Day chocolate alert",
+          "summary": "Escalating violence returned to eastern Democratic Republic of Congo (DRC) a year after a wave of fighting caused citizens to flee to Burundi, the UN Children’s Fund (UNICEF) warned, calling for a renewed surge in international support.",
+          "link": "https://news.un.org/feed/view/en/story/2026/12/1168938",
+          "pubDate": "Sat, 05 Dec 2026 12:00:00 +0000",
+          "source": "UN News Global",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        },
+        {
+          "id": "c369bff546f6",
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+          "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+          "pubDate": "Tue, 08 Dec 2026 10:17:17 GMT",
+          "source": "BBC World",
+          "category": "World Summits & Orgs",
+          "exams": [
+            "RRB NTPC / SM",
+            "SBI / RRB Mains",
+            "Group 2"
+          ],
+          "relevanceScore": 1
+        }
+      ]
+    }
+  }
 }
